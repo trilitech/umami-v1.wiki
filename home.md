@@ -4,5 +4,6 @@
 
 ## Code guidelines
 
+- [Standard library]()
 - [I18n]()
 - [Error messages]()
