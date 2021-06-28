@@ -1,4 +1,8 @@
-## Building your branch
+## Preparing a merge request
+
+If you branch does not comply with following points, please rewrite/clean the history. 
+
+- If it's too long and you expect it will be hard to read, please split it. If your branch contains refactoring, submitting them first is a good approach. 
 
 - Give a meaningful and consistent name to the branch
 
@@ -12,9 +16,8 @@
 
 - Every commit should compile
 
-- Follow the format of commit names, <Component>: <message>, with message in indicative or imperative present mood e.g. Shell: fix bug #13 rather than Shell: fixed bug #13. Use multilines commit messages for important commits.
+- Follow the format of commit names, <Component>: <message>, with message in indicative or imperative present mood e.g. `Onboarding: fix derivation path (#13)` rather than `Onboarding: fixed derivation path (#13)`. Use multilines commit messages for important commits.
 
 - Document your changes, in the MR description and commit messages. Imagine if somebody asked what your change was about in front of the coffee machine, write down your answer and put it in the MR.
-
 
 (this is a subset of [Tezos guidelines](https://tezos.gitlab.io/developer/contributing.html)
