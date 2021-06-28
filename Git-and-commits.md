@@ -20,4 +20,4 @@ If you branch does not comply with following points, please rewrite/clean the hi
 
 - Document your changes, in the MR description and commit messages. Imagine if somebody asked what your change was about in front of the coffee machine, write down your answer and put it in the MR.
 
-(this is a subset of [Tezos guidelines](https://tezos.gitlab.io/developer/contributing.html)
+(this is a subset of [Tezos guidelines](https://tezos.gitlab.io/developer/contributing.html) )
