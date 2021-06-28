@@ -26,7 +26,7 @@ If you branch does not comply with following points, please rewrite/clean the hi
 
 ## Creating the merge request
 
-- If the work is ongoing, add `Draft:`. If the work is done, update the status of the corresponding issue on the [board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/1918673)
+- If the work is ongoing, add `Draft:` in your MR's title. If the work is done, update the status of the corresponding issue on the [board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/1918673) to _being reviewed_
 
 - Give it an appropriate title.
 
