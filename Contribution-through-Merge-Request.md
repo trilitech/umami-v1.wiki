@@ -6,8 +6,6 @@ If you branch does not comply with following points, please rewrite/clean the hi
 
 - Put simple, non-controversial commits first. For instance: commits that fix typos, improve documentation, or are simple enough that we may want to merge them even without the rest of the merge request. Even better put them in a separate MR which can be merged easily.
 
-- Divide and conquere: If it's too long and you expect it will be hard to read, please split it. If your branch contains refactoring, submitting them first is a good approach. 
-
 - Give a meaningful and consistent name to the branch
 
 - It is useful to prefix the name of the branch with the name of the developer to make it clear at a glance who is working on what: e.g. john@new-feature.
