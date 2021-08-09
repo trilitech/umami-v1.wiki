@@ -3,7 +3,7 @@
 1. Copy the template below
 2. Open a [new testcase](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/quality/test_cases/new)
 3. Put the template in and fill it up
-4. Write the title: [System] [TAG] [TESTNUMBER]
+4. Write the title: `OS TAG TESTNUMBER` (the `TESTNUMBER` is the occurence of the test done with the same os/tag
 
 ## Template
 
