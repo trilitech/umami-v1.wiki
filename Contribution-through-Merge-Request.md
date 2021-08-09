@@ -1,6 +1,6 @@
 ## Preparing a merge request
 
-If you branch does not comply with following points, please rewrite/clean the history. 
+If your branch does not comply with following points, please rewrite/clean the history. 
 
 - Isolate complicated parts of your patch in their own commits.
 
