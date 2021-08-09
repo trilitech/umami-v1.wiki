@@ -98,7 +98,6 @@
 - [ ] Register token FA1.2 contract
 - [ ] Delete token contract
 
-
 ### Settings
 - [ ] Change verification blocks setting 
 - [ ] Observe new blocks setting in Operations
