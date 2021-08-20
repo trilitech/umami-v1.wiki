@@ -7,7 +7,7 @@
 - [Standard library](Standard library)
 - [I18n](Internationalization)
 - [Error management]()
-- [Tools]()
+- [Icons]()
 
 ## Deployment process
 - [Writing a testrun](Test cases)
