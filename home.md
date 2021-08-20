@@ -10,4 +10,4 @@
 - [Icons]()
 
 ## Deployment process
-- [Writing a testrun](Test cases)
+- [Writing a testrun](Test runs)
