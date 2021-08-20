@@ -5,8 +5,8 @@
 ## Code guidelines
 
 - [Standard library](Standard library)
-- [I18n]()
-- [Error messages]()
+- [I18n](Internationalization)
+- [Error management]()
 - [Tools]()
 
 ## Deployment process
