@@ -6,7 +6,7 @@
 
 - [Standard library](Standard library)
 - [I18n](Internationalization)
-- [Error management]()
+- [Error management](Error management)
 - [Icons]()
 
 ## Deployment process
