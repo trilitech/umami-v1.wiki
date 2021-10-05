@@ -16,3 +16,4 @@
 ## User Documentation
 
 - [Batch File Format Specifications](Batch File Format Specifications)
+- [Adding a custom network](Custom Network Creation)
