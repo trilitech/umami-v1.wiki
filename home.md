@@ -11,3 +11,8 @@
 
 ## Deployment process
 - [Writing a testrun](Test runs)
+
+
+## User Documentation
+
+- [Batch File Format Specifications](Batch File Format Specifications)
