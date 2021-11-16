@@ -17,3 +17,7 @@
 
 - [Batch File Format Specifications](Batch File Format Specifications)
 - [Adding a custom network](Custom Network Creation)
+
+## FAQ - Support
+Frequently asked questions and recurring support request answers.
+- FAQ: [Umami Password Reset](FAQ/Umami Password Reset)
