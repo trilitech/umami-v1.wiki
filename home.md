@@ -1,4 +1,4 @@
-
+[[_TOC_]]
 # Contribution guidelines
 - [How to contribute through MRs](contrib/Contribution through Merge Request)
 
