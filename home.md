@@ -20,4 +20,4 @@
 
 ## FAQ - Support
 Frequently asked questions and recurring support request answers.
-- FAQ: [Umami Password Reset](FAQ/Umami Password Reset)
+- [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
