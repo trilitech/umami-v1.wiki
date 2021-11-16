@@ -1,23 +1,24 @@
-## Contribution guidelines
-- [How to contribute through MRs](Contribution through Merge Request)
+
+# Contribution guidelines
+- [How to contribute through MRs](contrib/Contribution through Merge Request)
 
 
 ## Code guidelines
 
-- [Standard library](Standard library)
-- [I18n](Internationalization)
-- [Error management](Error management)
+- [Standard library](contrib/Standard library)
+- [I18n](contrib/Internationalization)
+- [Error management](contrib/Error management)
 - [Icons]()
 
 ## Deployment process
-- [Writing a testrun](Test runs)
+- [Writing a testrun](ontrib/Test runs)
 
 
-## User Documentation
+# User Documentation
 
-- [Batch File Format Specifications](Batch File Format Specifications)
-- [Adding a custom network](Custom Network Creation)
+- [Batch File Format Specifications](doc/Batch File Format Specifications)
+- [Adding a custom network](doc/Custom Network Creation)
 
-## FAQ - Support
+# FAQ - Support
 Frequently asked questions and recurring support request answers.
 - [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
