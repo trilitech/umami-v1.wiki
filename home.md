@@ -22,4 +22,4 @@
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
 - [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
-- [FAQ/Error 429 Too many Requests](FAQ/Error 429 Too many Requests)
+- [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
