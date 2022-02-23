@@ -20,7 +20,8 @@ yarn electron:build
 - Run the following command: 
 
 ```
-curl --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
+curl 
+  --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
   --upload-file umami-<VERSION>.<EXT> 
   "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/<VERSION>/umami-<VERSION>.<EXT>?status=default"
 ```
