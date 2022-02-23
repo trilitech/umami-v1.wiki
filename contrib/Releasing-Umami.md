@@ -10,18 +10,40 @@ yarn electron:build
 
 ### Linux
 
-Install snap (from your package manager) and snapcraft from snap:
-`snap install snapcraft`
+- Install snap (from your package manager) and snapcraft from snap:
+```
+snap install snapcraft
+```
 
-@picdc comment: I recommend using [LXD](https://snapcraft.io/docs/build-on-lxd) as backend to build the snap:
+- @picdc comment: I recommend using [LXD](https://snapcraft.io/docs/build-on-lxd) as backend to build the snap:
 ```
 snap install lxd
 sudo lxd init
 ```
 
-Install `rpmbuild` from your package manager (on fedora, the packages are `fedora-packager rpmdevtools`).
+- Install `rpmbuild` from your package manager (on fedora, the packages are `fedora-packager rpmdevtools`).
 
-Once everything is in order, simply use `make dist`: it will generate the packages in the `dist` folder.
+- Once everything is in order, simply use `make dist`: it will generate the packages in the `dist` folder.
+
+#### Snap upload
+
+- Install the `review-tools`
+```
+sudo snap install review-tools
+```
+
+- _First time only_ Login with snap using the credentials:
+```
+snapcraft login
+```
+
+- Upload the newly built snap
+```
+snapcraft upload dist/umami_x.y.z.snap
+```
+
+- On [umami release page](https://snapcraft.io/umami/releases), drag and drop the newly uploaded binary into the `stable` channel and save. Note this can be done directly during the upload.
+![image](uploads/50088616741f5c80b35cc06021ed3e78/image.png)
 
 ### Windows
 
