@@ -25,6 +25,8 @@ Once everything is in order, simply use `make dist`: it will generate the packag
 
 ### Windows
 
+Currently nothing particular as we don't sign the app on windows.
+
 ## Upload the binary to package registry
 
 - [Generate a private token](https://gitlab.com/-/profile/personal_access_tokens)
