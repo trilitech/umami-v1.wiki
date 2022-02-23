@@ -1,7 +1,7 @@
 [[_TOC_]]
 # Contribution guidelines
 - [How to contribute through MRs](contrib/Contribution through Merge Request)
-
+- [Code review](contrib/Code Review)
 
 ## Code guidelines
 
@@ -13,7 +13,6 @@
 ## Deployment process
 - [Writing a testrun](contrib/Test runs)
 - [Uploading a binary package](contrib/Releasing Umami)
-
 
 # User Documentation
 
