@@ -11,7 +11,8 @@
 - [Icons]()
 
 ## Deployment process
-- [Writing a testrun](ontrib/Test runs)
+- [Writing a testrun](contrib/Test runs)
+- [Uploading a binary package](contrib/Uploading)
 
 
 # User Documentation
