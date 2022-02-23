@@ -10,6 +10,19 @@ yarn electron:build
 
 ### Linux
 
+Install snap (from your package manager) and snapcraft from snap:
+`snap install snapcraft`
+
+@picdc comment: I recommend using [LXD](https://snapcraft.io/docs/build-on-lxd) as backend to build the snap:
+```
+snap install lxd
+sudo lxd init
+```
+
+Install `rpmbuild` from your package manager (on fedora, the packages are `fedora-packager rpmdevtools`).
+
+Once everything is in order, simply use `make dist`: it will generate the packages in the `dist` folder.
+
 ### Windows
 
 ## Upload the binary to package registry
