@@ -25,3 +25,17 @@ curl
   --upload-file umami-<VERSION>.<EXT> 
   "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/<VERSION>/umami-<VERSION>.<EXT>?status=default"
 ```
+
+## Create a release
+
+- Close [all the issues labeled](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues?sort=updated_desc&state=opened&label_name[]=state::latest+release) ~19703685
+
+- Open a [new release](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/releases)
+
+- Add the files using the links from the [package registry](
+https://gitlab.com/nomadic-labs/umami-wallet/umami/-/packages)
+
+- Add the patch note. Use [issues tagged](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues?sort=updated_desc&state=opened&label_name[]=state::develop+branch
+) ~19659929 as source of truth
+
+- Set all issues above to ~19703685
