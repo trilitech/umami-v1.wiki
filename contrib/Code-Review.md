@@ -1,6 +1,3 @@
-Code Review
------------
-
 In Umami project all the code is peer reviewed before getting committed in the
 develop branch.
 Briefly, a code review is a discussion between two or
