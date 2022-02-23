@@ -3,6 +3,7 @@ develop branch.
 Briefly, a code review is a discussion between two or
 more developers about changes to the code to address an issue.
 
+_(content stolen from [tezos](https://gitlab.com/tezos/tezos/-/blob/master/docs/developer/contributing.rst))_
 
 ## Merge Request Approvals
 
