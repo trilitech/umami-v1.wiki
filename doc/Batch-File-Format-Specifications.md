@@ -66,13 +66,13 @@ The justification for this is that the batch is agnostic of where the transactio
 #### Simple Tez Transaction
 
 As per the [specification](#Formal Specification)'s `teztx` definition, the base-token tez transaction requires:
-1. a tz(1|2|3) address as the intended destination; and
+1. a tz(1|2|3) or KT1 address as the intended destination; and
 1. the amount of tez to send
 
 #### Token Transaction
 
 As per the [specification](#Formal Specification)'s `tokentx` definition, a token transaction requires:
-1. a tz(1|2|3) address as the intended destination;
+1. a tz(1|2|3) or KT1 address as the intended destination;
 1. the amount of token to send;
 1. the address to the contract that manages the token; and
 1. (optional) the token_id of the token within the contract
