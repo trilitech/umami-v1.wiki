@@ -53,7 +53,6 @@ Currently nothing particular as we don't sign the app on windows.
 
 - [Generate a private token](https://gitlab.com/-/profile/personal_access_tokens)
 
-
 - Run the following command: 
 
 ```
@@ -61,6 +60,25 @@ curl
   --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
   --upload-file umami-<VERSION>.<EXT> 
   "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/<VERSION>/umami-<VERSION>.<EXT>?status=default"
+```
+
+### After auto-update
+
+With auto update, all files should be located under the same directory called `update`.
+
+```
+curl 
+  --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>"
+  --upload-file umami-<VERSION>.<EXT> 
+  "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/umami-<VERSION>.<EXT>?status=default"
+```
+
+Then, the `lastest.yml` must be uploaded in the same place. After uploading, previous `lastest.yml` must be removed.
+
+```
+curl 
+  --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
+  --upload-file latest-linux.yml "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/latest-linux.yml?status=default"
 ```
 
 ## Create a release
