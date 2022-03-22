@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Compile a binary on your system
 
 - Run the command:
