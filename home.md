@@ -12,7 +12,7 @@
 
 ## Deployment process
 - [Writing a testrun](contrib/Test runs)
-- [Uploading a binary package](contrib/Releasing Umami)
+- [Releasing](contrib/Releasing Umami)
 
 # User Documentation
 
