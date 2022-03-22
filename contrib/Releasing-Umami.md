@@ -62,7 +62,7 @@ curl
   "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/<VERSION>/umami-<VERSION>.<EXT>?status=default"
 ```
 
-### After auto-update
+### When auto-update is merged
 
 With auto update, all files should be located under the same directory called `update`.
 
