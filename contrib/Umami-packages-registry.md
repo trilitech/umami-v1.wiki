@@ -1,7 +1,5 @@
 [[_TOC_]]
 
-# Context
-
 We describe here how to update Umami package registry
 
 ## Uploading to gitlab (generic packages)
