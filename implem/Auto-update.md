@@ -55,13 +55,13 @@ sequenceDiagram
     Main thread ->>- Render thread: update available
 
 
-    Render thread ->> Main thread: download update
+    Render thread ->>+ Main thread: download update
 
     loop download
          Main thread --> Render thread: download progress 0 to 100
     end
 
-    Main thread   ->> Render thread: update downloaded
+    Main thread   ->>- Render thread: update downloaded
     Render thread ->> Main thread: quit and install
 
 ```
@@ -139,14 +139,14 @@ sequenceDiagram
     Main thread ->>- Render thread: update available
 
 
-    Render thread ->> Main thread: download update
+    Render thread ->>+ Main thread: download update
 
     loop download
          Main thread --> Render thread: download progress 0 to n
          Note right of Main thread: errors
     end
 
-    Main thread   ->> Render thread: update error (msg)
+    Main thread   ->>- Render thread: update error (msg)
 
 ```
 
