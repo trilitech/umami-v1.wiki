@@ -16,7 +16,7 @@
 
 ## Developer documentation
 
-- [Auto-update](Auto-update)
+- [Auto-update](implem/Auto-update)
 
 ## User Documentation
 
