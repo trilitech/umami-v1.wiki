@@ -53,6 +53,8 @@ Currently nothing particular as we don't sign the app on windows.
 
 ## Upload the binary to package registry
 
+See here [Umami's package registry documentation](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/contrib/Umami-packages-registry)
+
 - [Generate a private token](https://gitlab.com/-/profile/personal_access_tokens)
 
 - Run the following command: 
