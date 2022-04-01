@@ -1,8 +1,6 @@
 [[_TOC_]]
 
-We describe here how to update Umami package registry
-
-## Uploading to gitlab (generic packages)
+We describe here how to update Umami gitlab package registry
 
  Warnings : 
  * Do not use the upload api but only the projects/packages one : gitlab does not currently allow to remove uploads : https://docs.gitlab.com/ee/user/packages/generic_packages/
