@@ -3,8 +3,9 @@
 We describe here how to update Umami gitlab package registry
 
  Warnings : 
- * Do not use the upload api but only the projects/packages one : gitlab does not currently allow to remove uploads : https://docs.gitlab.com/ee/user/packages/generic_packages/
- * access_token : find or generate your acess token https://docs.gitlab.com/ee/api/index.html#personalproject-access-tokens
+ * :warning:  **Do not** use the _upload api_ as gitlab does not allow to clean those files later on.
+ * :white_check_mark: Use only the _projects/packages_ api : gitlab does not currently allow to remove uploads : https://docs.gitlab.com/ee/user/packages/generic_packages/
+ * :lock:  access_token : find or generate your acess token https://docs.gitlab.com/ee/api/index.html#personalproject-access-tokens
 
 
 ### send hidden package
