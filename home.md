@@ -14,12 +14,16 @@
 - [Writing a testrun](contrib/Test runs)
 - [Releasing](contrib/Releasing Umami)
 
-# User Documentation
+## Developer documentation
+
+- [Auto-update](Auto-update)
+
+## User Documentation
 
 - [Batch File Format Specifications](doc/Batch File Format Specifications)
 - [Adding a custom network](doc/Custom Network Creation)
 
-# FAQ - Support Knowledge Base
+## FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
 - [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
 - [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
