@@ -12,6 +12,7 @@
 
 ## Deployment process
 - [Writing a testrun](contrib/Test runs)
+- [Package registry](contrib/Umami packages registry)
 - [Releasing](contrib/Releasing Umami)
 
 ## Developer documentation
