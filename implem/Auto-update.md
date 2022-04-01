@@ -14,6 +14,17 @@ For this, we use `IPC`. While `IPC` allows to send complex messages through a ch
 #### From the button
 
 ###### No update available
+```mermaid
+sequenceDiagram
+    participant Render thread
+    participant Main thread
+    Render thread ->>+ Main thread: check for updates
+    Note right of Main thread: checks
+    Main thread ->>- Render thread: update not available
+
+```
+
+<details><summary>Click to expand</summary>
 
 ```
 [Render thread]                     [main thread]
@@ -27,7 +38,35 @@ For this, we use `IPC`. While `IPC` allows to send complex messages through a ch
 
 ```
 
+
+</details>
+
+
+
 ###### Update available, quit and install
+
+```mermaid
+sequenceDiagram
+    participant Render thread
+    participant Main thread
+
+    Render thread ->>+ Main thread: check and asks
+    Note right of Main thread: checks
+    Main thread ->>- Render thread: update available
+
+
+    Render thread ->> Main thread: download update
+
+    loop download
+         Main thread --> Render thread: download progress 0 to 100
+    end
+
+    Main thread   ->> Render thread: update downloaded
+    Render thread ->> Main thread: quit and install
+
+```
+
+<details><summary>Click to expand</summary>
 
 ```
 [Render thread]                     [Main thread]
@@ -53,10 +92,27 @@ For this, we use `IPC`. While `IPC` allows to send complex messages through a ch
        |                                 |
 ```
 
+
+</details>
+
+
 ##### Update Server unavailable
 
+```mermaid
+sequenceDiagram
+    participant Render thread
+    participant Main thread
+    Render thread ->>+ Main thread: check for updates
+    Note right of Main thread: checks
+    Note right of Main thread: errors
+    Main thread ->>- Render thread: check update error
+
 ```
-[Render thread]                     [Main thread]
+
+
+<details><summary>Click to expand</summary>
+
+```
        |                                 |
        | ------ check-for-updates -----> |
        |                                 |
@@ -69,7 +125,35 @@ For this, we use `IPC`. While `IPC` allows to send complex messages through a ch
 
 ```
 
+</details>
+
 ##### Error during download
+
+```mermaid
+sequenceDiagram
+    participant Render thread
+    participant Main thread
+
+    Render thread ->>+ Main thread: check and asks
+    Note right of Main thread: checks
+    Main thread ->>- Render thread: update available
+
+
+    Render thread ->> Main thread: download update
+
+    loop download
+         Main thread --> Render thread: download progress 0 to n
+         Note right of Main thread: errors
+    end
+
+    Main thread   ->> Render thread: update error (msg)
+
+```
+
+
+
+
+<details><summary>Click to expand</summary>
 
 ```
 [Render thread]                     [Main thread]
@@ -89,6 +173,10 @@ For this, we use `IPC`. While `IPC` allows to send complex messages through a ch
        | <----- update-error(msg) ------ |
        |                                 |
 ```
+
+</details>
+
+</details>
 
 Umami will poll the server for updates at start, and every consecutive hour. 
 Updates can be downloaded in the background, if the user did not deactivate
