@@ -85,6 +85,14 @@ curl
   --upload-file latest-linux.yml "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/latest-linux.yml?status=default"
 ```
 
+:warning: For MacOS, the `umami-<version>-mac.zip` has to be uploaded too.
+
+```
+curl 
+  --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
+  --upload-file latest-linux.yml "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/umami-<version>-mac.zip?status=default"
+```
+
 ## Create a release
 
 1. Close [all the issues labeled](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues?sort=updated_desc&state=opened&label_name[]=state::latest+release) ~19703685
