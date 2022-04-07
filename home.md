@@ -1,10 +1,23 @@
+<table><tr><td>
+
 [[_TOC_]]
+</td>
+
+## User Documentation
+
+- [Batch File Format Specifications](doc/Batch File Format Specifications)
+- [Adding a custom network](doc/Custom Network Creation)
+
+# FAQ - Support Knowledge Base
+Frequently asked questions and recurring support request answers.
+- [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
+- [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
+
 # Contribution guidelines
 - [How to contribute through MRs](contrib/Contribution through Merge Request)
 - [Code review](contrib/Code Review)
 
 ## Code guidelines
-
 - [Standard library](contrib/Standard library)
 - [I18n](contrib/Internationalization)
 - [Error management](contrib/Error management)
@@ -15,16 +28,12 @@
 - [Package registry](contrib/Umami packages registry)
 - [Releasing](contrib/Releasing Umami)
 
-## Developer documentation
-
+## Implementation documentation
 - [Auto-update](implem/Auto-update)
 
-## User Documentation
 
-- [Batch File Format Specifications](doc/Batch File Format Specifications)
-- [Adding a custom network](doc/Custom Network Creation)
-
-## FAQ - Support Knowledge Base
-Frequently asked questions and recurring support request answers.
-- [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
-- [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
+# Processes informations
+- [Terminology](process/terminology)
+- [Operations Handbook](process/operations handbook)
+- [Incident Management Policy](process/incident management)
+- [Change Management (CAB)](process/change management - cab)
