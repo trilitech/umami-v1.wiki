@@ -1,9 +1,10 @@
-<table><tr><td>
+
 
 [[_TOC_]]
-</td>
 
-## User Documentation
+<hr/>
+
+# User Documentation
 
 - [Batch File Format Specifications](doc/Batch File Format Specifications)
 - [Adding a custom network](doc/Custom Network Creation)
