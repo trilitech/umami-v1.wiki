@@ -14,6 +14,8 @@ Frequently asked questions and recurring support request answers.
 - [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
 - [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
 
+<hr/> 
+
 # Contribution guidelines
 - [How to contribute through MRs](contrib/Contribution through Merge Request)
 - [Code review](contrib/Code Review)
@@ -32,8 +34,9 @@ Frequently asked questions and recurring support request answers.
 ## Implementation documentation
 - [Auto-update](implem/Auto-update)
 
+<hr/>
 
-# Processes informations
+# Processes information
 - [Terminology](process/terminology)
 - [Operations Handbook](process/operations handbook)
 - [Incident Management Policy](process/incident management)
