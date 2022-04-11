@@ -69,7 +69,7 @@ Quick links (issues boards for CAB meetings) :
 
 
 
-# Change Management
+# Change Management & Change Advisory Board process
 
 [[_TOC_]]
 
