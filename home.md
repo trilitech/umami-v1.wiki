@@ -37,7 +37,7 @@ Frequently asked questions and recurring support request answers.
 <hr/>
 
 # Processes information
-- [Terminology](process/terminology)
 - [Operations Handbook](process/operations handbook)
 - [Incident Management Policy](process/incident management)
-- [Change Management (CAB)](process/change management - cab)
+- [Change Management (CAB)](process/change-management-cab)
+- [Terminology](process/terminology)
