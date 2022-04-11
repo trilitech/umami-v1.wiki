@@ -1,8 +1,16 @@
+Quick links (change creation from template) :
+
+|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
+|---|---|---|---|---| 
+
+Quick links (issues boards for CAB meetings) :
+
+|Review Board :| [CAB Review Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2805650?&label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change) |
+|---|---|---|---|
 
 
 ### How to determine which type of change ?
 <div align="center">
-
 
 ```mermaid
 graph TD
@@ -88,7 +96,7 @@ For Umami, the CAB team is defined so that it covers the 3 main areas of the pro
 - **Operation** : @comeh or @philippewang.info 
 - **Business** : @SamREye 
 
-Each template contains the following fields to ease tracing of approbation or review. The CAB should trace using their `@user` gitlab user handle.
+Each template contains the following fields to ease tracing of approbation or review. Ticking the box directly from the "view" interface traces the actions in the issue history. The CAB members can also trace their choice using their `@user` gitlab user handle.
 ```
 <!-- [ Approvals | Reviews] : check the box [x], you may also add your @user handle at the end of the line -->
 [Approvals / Reviews ] required :
@@ -99,36 +107,40 @@ Each template contains the following fields to ease tracing of approbation or re
 
 
 ## Types of changes
-We will trace all changes affecting the production environments using gitlab issues, differentiating them with labels to account for the differences.
+We trace all changes affecting the production environments using gitlab issues, differentiating them with labels to account for the differences.
 
-Templates are in place to help their creation : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/tree/master/.gitlab/issue_templates
+Templates are in place to help creating each change type: https://gitlab.com/nomadic-labs/umami-wallet/umami/-/tree/master/.gitlab/issue_templates
 
 All changes should have the ~"Change" label in order to trace them in the [CAB Changes Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change)  (gitlab limitation).
 
 All provided templates contain 2 parts :
-* **General** issue description
-* **Metadata** : for project management, 
+* **General** change description (including context, step by step procedure, rollback, etc.)
+* **Metadata** : for project management
    * setting appropriate labels using gitlab quick actions `/label ~"label"`
-   * fields to record CAB validation (approvers or reviewers) using `@user` gitlab handles 
+   * setting assigned users using gitlab quick actions  `/assign @user` for each CAB team member
+   * fields to record CAB validation (approvers or reviewers) using `@user` gitlab handles or checkboxes
 ```
 <!-- METADATA for project management, please leave the following lines --> 
 [...]
 <!-- METADATA - end -->
 ```
 
-| criteria                       | Configuration Change | Regular Change | Scheduled Change | Emergency Change |
-| ---                            | ---                  | ---            | ---              | ---              |
-| Validated before application ? | yes                  | yes            | yes              | no               |
-| Reviewed  after  application ? | no                   | no             | no               | yes              |
-| Val. or Rev. by Development ?  | yes                  | yes            | yes              | yes              |
-| Val. or Rev. by Operations ?   | yes                  | yes            | yes              | yes              |
-| Val. or Rev. by Business ?     | (opt.)               | yes            | yes              | yes              |
+|Criteria | [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
+| ---                                | ---                  | ---            | ---              | ---              |
+| Validated **before** application ? | yes                  | yes            | yes              | no               |
+| Reviewed  **after**  application ? | no                   | no             | no               | yes              |
+| Val. or Rev. by Development ?      | yes                  | yes            | yes              | yes              |
+| Val. or Rev. by Operations ?       | yes                  | yes            | yes              | yes              |
+| Val. or Rev. by Business ?         | (optional)           | yes            | yes              | yes              |
+
 
 
 |change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
 |---|---|---|---|---| 
 
-### Graphical representation
+### Step by step process 
+The following diagram describes the step by step process from _ideation_ to _change type_ decision, approbation, reviews and actual change application.
+
 
 ```mermaid
 graph LR
@@ -179,6 +191,9 @@ Configuration change, to be approved by the CAB before applying.
 * Change type identification label : ~"Change::Configuration"
 * Labels to add at creation for change management : ~Change ~"CAB::to-approve"
 
+Configuration Change Objectives :
+- communicate with the whole CAB on the change, so that all aspects are planned and taken into account
+
 ### Regular Change
 Regular change, to be approved by the CAB *before* applying.
 
@@ -189,6 +204,9 @@ Regular change, to be approved by the CAB *before* applying.
 * Change type identification label : 
 ~"Change::Regular" 
 * Labels to add at creation for change management : ~Change ~"CAB::to-approve"
+
+Regular Change Objectives :
+- communicate with the whole CAB on the change, so that all aspects are planned and taken into account
 
 ### Scheduled Change
 
@@ -204,6 +222,9 @@ A scheduled change is usually set on external dependencies.
 * Change type identification label : ~"Change::Scheduled"
 * Labels to add at creation for change management : ~Change ~"CAB::to-approve"
 
+Scheduled Change Objectives :
+- communicate with the whole CAB on the change, so that all aspects are planned and taken into account
+- plan and organize the change so that the various dependencies are properly accounted for in the proper order for this change
 
 ### Emergency Change
 
@@ -213,6 +234,17 @@ It has be reviewed by the CAB afterward, this will help identify issues in the s
 It is usally created in case of an incident (which you can linke to the change request), and should be filed so that the change be analysed as part of the incident response (ideally, to prevent it from re-happening).
 
 - **Review** : Emergency changes should be reviewed by Development, Operations and Business after having been applied.
+
+* Creation from template direct link  : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency
+* Template : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Change%20Emergency.md
+* Change type identification label : ~"Change::Emergency"
+* Labels to add at creation for change management :  ~Change ~"CAB::to-review"
+
+Emergency Change Objectives:
+- communicate with the whole CAB on the emergency change that happened, so that all aspects are taken into account, even afterward if required.
+- provide a place where to note the fix(es) or workaround in case the issue arise again (and avoid re-investigation)
+- record the occurence of recurring issues to raise the attention on specific issues or faulty compoment (a recurring failure will have more importance)
+
 
 * Creation from template direct link  : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency
 * Template : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Change%20Emergency.md
@@ -238,7 +270,11 @@ The [CAB Changes](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/27
 
 
 **Actions by the last CAB approver** :
-* Once all CAB validations have been received any change should be processed from ~"CAB::to-approve" to ~"CAB::to-perform". The issue *Assignee* can be notified that the operation can be performed.
+* Once all CAB validations have been received any change should be processed from ~"CAB::to-approve" to ~"CAB::to-perform". 
+Whoever is in charge of this change (usually remaining issue *Assignee*) can be notified that the operation can be performed. 
+`/label ~"CAB::to-perform"`
+Once the change has been performed, the issue can be closed without further action from the CAB.
+
 
 **Actions by the last CAB reviewer** :
 * Once all CAB validations have been received any change should be processed from ~"CAB::to-review" to ~"closed".
