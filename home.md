@@ -36,7 +36,7 @@ Frequently asked questions and recurring support request answers.
 
 <hr/>
 
-# Processes information
+# [Processes information](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/process/)
 - [Operations Handbook](process/operations handbook)
 - [Incident Management Policy](process/incident management)
 - [Change Management (CAB)](process/change-management-cab)
