@@ -57,17 +57,6 @@ See here [Umami's package registry documentation](https://gitlab.com/nomadic-lab
 
 - [Generate a private token](https://gitlab.com/-/profile/personal_access_tokens)
 
-- Run the following command: 
-
-```
-curl 
-  --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
-  --upload-file umami-<VERSION>.<EXT> 
-  "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/<VERSION>/umami-<VERSION>.<EXT>?status=default"
-```
-
-### When auto-update is merged
-
 With auto update, all files should be located under the same directory called `update`.
 
 ```
