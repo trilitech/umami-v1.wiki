@@ -79,7 +79,7 @@ curl
 ```
 curl 
   --header "PRIVATE-TOKEN: <PRIVATE-TOKEN>" 
-  --upload-file latest-linux.yml "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/umami-<version>-mac.zip?status=default"
+  --upload-file umami-<version>-mac.zip "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/umami-<version>-mac.zip?status=default"
 ```
 
 ## Create a release
