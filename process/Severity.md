@@ -5,7 +5,7 @@ In case of security incidents, we may need to define the severity level either p
 * Actual severity (or Impact): what the incident actually caused
 * Potential severity: the highest possible severity of an incident
 
-| Severity | Definition | Example |
+| Severity | Definition | Examples |
 | --- | --- | --- |
 | High          | Loss of assets, leak/loss of business-critical data or system to become systemically inoperable |  | 
 | Medium        | Leak/loss of protected data, or partial disabling of system or some of its features to some/all end users | | 
