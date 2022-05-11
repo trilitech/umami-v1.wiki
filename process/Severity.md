@@ -6,10 +6,10 @@
 
 | Severity | Definition | Examples |
 | --- | --- | --- |
-| High          | Loss of assets, leak/loss of business-critical data or system to become systemically inoperable |  | 
-| Medium        | Leak/loss of protected data, or partial disabling of system or some of its features to some/all end users | | 
-| Low           | Leak/loss of non-public data, or some system interruption requiring sysadmin intervention, with little-to-no end-user impact | | 
-| Informational | Leak of system specification information, without impact to end users | | 
+| High          | (i) Loss of assets, (ii) leak/loss of critical data or (iii) systemic adverse impact to end users | (1) system outage by DDoS; (2) hacked crypto assets or keys; (3) loss of business-critical data; (4) loss of context data, leading to outage | 
+| Medium        | (i) Leak/loss of protected data, or (ii) partial adverse impact to end users | (1) Attack renders features(s) unavailable; (2) leakage of data protected for compliance | 
+| Low           | (i) Leak/loss of non-public data, but not protected, or (ii) some system interruption requiring sysadmin intervention, with little-to-no end-user impact | (1) System intrusion (without critical or protected data leakage); (2) attack destablilizes infrastructure (without significant end user impact) | 
+| Informational | Leak of system specification information, without impact to end users | (1) leak of OS or hardware specifications from APIs | 
 
 ## Context-Dependent Severity Types
 
