@@ -10,6 +10,9 @@ yarn electron:build
 
 ### MacOs
 
+**Doc TODO**
+
+
 ### Linux
 
 - Install snap (from your package manager) and snapcraft from snap:
@@ -92,3 +95,12 @@ curl
 4. Add the patch note. Use [issues tagged](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues?sort=updated_desc&state=opened&label_name[]=state::develop+branch) ~19659929 as source of truth
 
 5. Set all issues above to ~19703685
+
+### Communication 
+
+* Coordinate with DRI for umamiwallet.com link update
+
+* Coordinate with the communication and DRI for the following :
+  * Add a mention in the Nomadic-labs Weekly staff hackMD 
+  * Add mention in slack tezos-dev #umami (public)
+  * Add mention in twitter umamiwallet
