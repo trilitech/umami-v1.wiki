@@ -1,7 +1,7 @@
 Quick links (change creation from template) :
 
-|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
-|---|---|---|---|---| 
+|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
+|---|---|---|---|---|---| 
 
 Quick links (issues boards for CAB meetings) :
 
@@ -20,6 +20,7 @@ ce[open Emergency Change]
 cr[open Regular Change]
 cs[open Scheduled Change]
 cc[open Configuration Change]
+cd[open Dependency Change]
 
 cno[No need to file a Change issue]
 
@@ -37,7 +38,11 @@ qnow -->|yes| qwhen
 
 qwhen(does it have a fixed date for application ?)
 qwhen -->|yes it has to be performed on a specific date| cs
-qwhen  -->|no| qbiz
+qwhen  -->|no| qdep
+
+qdep(does it impacts dependencies)
+qdep -->|yes there is a dependency change| cd
+qdep -->|no| qbiz
 
 qbiz(does it have business impact ?)
 qbiz -->|yes it has business impacts| cr
@@ -52,15 +57,15 @@ qbiz  -->|no| cc
 
 
   classDef cab_process fill:#f96,stroke:#333,stroke-width:1px
-  class ce,cr,cc,cs cab_process
+  class ce,cr,cc,cs,cd cab_process
 ```
 
 </div>
 
 Quick links (change creation from template) :
 
-|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
-|---|---|---|---|---| 
+|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
+|---|---|---|---|---|---| 
 
 Quick links (issues boards for CAB meetings) :
 
@@ -125,18 +130,18 @@ All provided templates contain 2 parts :
 <!-- METADATA - end -->
 ```
 
-|Criteria | [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
-| ---                                | ---                  | ---            | ---              | ---              |
-| Validated **before** application ? | yes                  | yes            | yes              | no               |
-| Reviewed  **after**  application ? | no                   | no             | no               | yes              |
-| Val. or Rev. by Development ?      | yes                  | yes            | yes              | yes              |
-| Val. or Rev. by Operations ?       | yes                  | yes            | yes              | yes              |
-| Val. or Rev. by Business ?         | (optional)           | yes            | yes              | yes              |
+|Criteria | [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
+| ---                                | ---                  | ---            | ---              | ---              |---  |
+| Validated **before** application ? | yes                  | yes            | yes              | no               | yes |
+| Reviewed  **after**  application ? | no                   | no             | no               | yes              | no  |
+| Val. or Rev. by Development ?      | yes                  | yes            | yes              | yes              | yes |
+| Val. or Rev. by Operations ?       | yes                  | yes            | yes              | yes              | yes |
+| Val. or Rev. by Business ?         | (optional)           | yes            | yes              | yes              | yes |
 
 
 
-|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) |
-|---|---|---|---|---| 
+|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)|
+|---|---|---|---|---|---| 
 
 ### Step by step process 
 The following diagram describes the step by step process from _ideation_ to _change type_ decision, approbation, reviews and actual change application.
@@ -145,20 +150,20 @@ The following diagram describes the step by step process from _ideation_ to _cha
 ```mermaid
 graph LR
    id{idea} --> cr[fa:fa-ticket-alt Regular Change] 
-   dev{dev} --> cr[fa:fa-ticket-alt Regular Change]
+   dev{dev} --> cr[fa:fa-ticket-alt Regular Change] & cd
    
    ext{schedule} --> cs[fa:fa-ticket-alt Scheduled Change]
    id --> cc[Configuration Change] 
+   id --> cd[Dependency Change]
 
-    cr --> a
-    cs --> a
-    cc --> a>CAB approval] --> perform  --> close
+
+    cr & cs & cc & cd --> a>CAB approval] --> perform  --> close
 
 perform>Actual change application]
 
 
      classDef issue fill:#f96,stroke:#333,stroke-width:1px
-     class cr,cc,cs issue
+     class cr,cc,cs,cd issue
 
      classDef cab fill:red,stroke:#333,stroke-width:4px
      class a cab
@@ -252,6 +257,19 @@ Emergency Change Objectives:
 * Labels to add at creation for change management :  ~Change ~"CAB::to-review"
 
 
+### Dependency Change
+Dependency Change should be filed whenever a dependency is either added, removed or has a major modification for the application, either from the client application point of view or from the backend aspects.
+
+* Creation from template direct link  : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency
+* Template : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Change%20Dependency.md
+* Change type identification label : ~"Change::Dependency"
+* Labels to add at creation for change management :  ~Change ~"CAB::to-review"
+
+Dependency Change Objective : 
+- communicate with the whole CAB on the emergency change that happened, so that all aspects are taken into account, even afterward if required.
+- ensure that the documentation is updated accordingly
+- ensure that the monitoring is updated accordingly
+- ensure that the risks in case of failure are asserted
 
 
 ## Review and Approval process
