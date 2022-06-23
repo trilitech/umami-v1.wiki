@@ -24,7 +24,7 @@ Frequently asked questions and recurring support request answers.
 - [Standard library](contrib/Standard library)
 - [I18n](contrib/Internationalization)
 - [Error management](contrib/Error management)
-- [Icons]()
+- [Icons](contrib/Icons)
 
 ## Deployment process
 - [Writing a testrun](contrib/Test runs)
