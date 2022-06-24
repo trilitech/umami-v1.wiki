@@ -96,11 +96,12 @@ curl
 
 5. Set all issues above to ~19703685
 
+
 ### Communication 
 
 * Coordinate with DRI for umamiwallet.com link update
 
 * Coordinate with the communication and DRI for the following :
-  * Add a mention in the Nomadic-labs Weekly staff hackMD 
-  * Add mention in slack tezos-dev #umami (public)
-  * Add mention in twitter umamiwallet
+  * Add a mention in the [Nomadic-labs Weekly staff meet](https://docs.google.com/document/d/1gb4ItySuMP0zO67tFgfcipA37qwZkfG4/edit#heading=h.b8060i5csbt) 
+  * Add mention in [slack tezos-dev #umami](https://tezos-dev.slack.com/archives/C01TT28QR18) (public)
+  * Add mention in [twitter umamiwallet](https://twitter.com/UmamiWallet)
