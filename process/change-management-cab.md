@@ -87,7 +87,7 @@ The main focus of the changes are to maintain the production environments in opt
 
 We describe here the different categories of changes and the way they should be processed
 
-* **Responsability** : Each change is be under the responsability of users under the issue *Assignee* field.
+* **Responsibility** : Each change is be under the responsability of users under the issue *Assignee* field.
 * **Accountability** : The Umami Team *Change Advisory Board* (CAB) is accountable for the changes.
 
 ### "CAB" Change Advisory Board 
@@ -101,7 +101,9 @@ For Umami, the CAB team is defined so that it covers the 3 main areas of the pro
 - **Operation** : @comeh or @philippewang.info 
 - **Business** : @SamREye 
 
-Each template contains the following fields to ease tracing of approbation or review. Ticking the box directly from the "view" interface traces the actions in the issue history. The CAB members can also trace their choice using their `@user` gitlab user handle.
+Each template contains the following check-boxes to note the approvals or reviews. 
+Ticking the box directly from the _view_ interface traces the actions in the issue history. The CAB members can also trace their choice by their `@user` gitlab user handle or by adding a comment to the issue.
+
 ```
 <!-- [ Approvals | Reviews] : check the box [x], you may also add your @user handle at the end of the line -->
 [Approvals / Reviews ] required :
@@ -123,14 +125,14 @@ All provided templates contain 2 parts :
 * **Metadata** : for project management
    * setting appropriate labels using gitlab quick actions `/label ~"label"`
    * setting assigned users using gitlab quick actions  `/assign @user` for each CAB team member
-   * fields to record CAB validation (approvers or reviewers) using `@user` gitlab handles or checkboxes
+   * fields to record CAB validation (approvers or reviewers) using check-boxes or `@user` gitlab handles.
 ```
 <!-- METADATA for project management, please leave the following lines --> 
 [...]
 <!-- METADATA - end -->
 ```
 
-|Criteria | [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
+| Criteria | [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
 | ---                                | ---                  | ---            | ---              | ---              |---  |
 | Validated **before** application ? | yes                  | yes            | yes              | no               | yes |
 | Reviewed  **after**  application ? | no                   | no             | no               | yes              | no  |
@@ -140,12 +142,12 @@ All provided templates contain 2 parts :
 
 
 
-|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)|
+| change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)|
 |---|---|---|---|---|---| 
+
 
 ### Step by step process 
 The following diagram describes the step by step process from _ideation_ to _change type_ decision, approbation, reviews and actual change application.
-
 
 ```mermaid
 graph LR
@@ -197,7 +199,8 @@ Configuration change, to be approved by the CAB before applying.
 * Labels to add at creation for change management : ~Change ~"CAB::to-approve"
 
 Configuration Change Objectives :
-- communicate with the whole CAB on the change, so that all aspects are planned and taken into account
+- communicate with the whole CAB on the change
+- ensure that all aspects are planned and taken into account
 
 ### Regular Change
 Regular change, to be approved by the CAB *before* applying.
@@ -211,7 +214,9 @@ Regular change, to be approved by the CAB *before* applying.
 * Labels to add at creation for change management : ~Change ~"CAB::to-approve"
 
 Regular Change Objectives :
-- communicate with the whole CAB on the change, so that all aspects are planned and taken into account
+- communicate with the whole CAB on the change
+- ensure that all aspects are planned and taken into account
+- if synchronization is required, ensure that a proper order is set to avoid disruptions
 
 ### Scheduled Change
 
@@ -228,8 +233,9 @@ A scheduled change is usually set on external dependencies.
 * Labels to add at creation for change management : ~Change ~"CAB::to-approve"
 
 Scheduled Change Objectives :
-- communicate with the whole CAB on the change, so that all aspects are planned and taken into account
-- plan and organize the change so that the various dependencies are properly accounted for in the proper order for this change
+- plan and organize the change so that the various dependencies are properly accounted for in the proper order for this change, at the proper time
+- communicate with the whole CAB on the change
+- ensure that all aspects are planned and taken into account
 
 ### Emergency Change
 
@@ -246,16 +252,15 @@ It is usally created in case of an incident (which you can linke to the change r
 * Labels to add at creation for change management :  ~Change ~"CAB::to-review"
 
 Emergency Change Objectives:
-- communicate with the whole CAB on the emergency change that happened, so that all aspects are taken into account, even afterward if required.
+- communicate with the whole CAB on the emergency change that happened
+- ensure that all aspects are taken into account, even afterwards if required.
 - provide a place where to note the fix(es) or workaround in case the issue arise again (and avoid re-investigation)
-- record the occurence of recurring issues to raise the attention on specific issues or faulty compoment (a recurring failure will have more importance)
-
+- record the occurrence of recurring issues to raise the attention on specific issues or faulty component (a recurring failure will have more importance)
 
 * Creation from template direct link  : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency
 * Template : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Change%20Emergency.md
 * Change type identification label : ~"Change::Emergency"
 * Labels to add at creation for change management :  ~Change ~"CAB::to-review"
-
 
 ### Dependency Change
 Dependency Change should be filed whenever a dependency is either added, removed or has a major modification for the application, either from the client application point of view or from the backend aspects.
@@ -266,7 +271,8 @@ Dependency Change should be filed whenever a dependency is either added, removed
 * Labels to add at creation for change management :  ~Change ~"CAB::to-review"
 
 Dependency Change Objective : 
-- communicate with the whole CAB on the emergency change that happened, so that all aspects are taken into account, even afterward if required.
+- communicate with the whole CAB on the emergency change that happened
+- ensure that all aspects are taken into account, even afterwards if required.
 - ensure that the documentation is updated accordingly
 - ensure that the monitoring is updated accordingly
 - ensure that the risks in case of failure are asserted
