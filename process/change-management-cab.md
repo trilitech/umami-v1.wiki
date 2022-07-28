@@ -263,7 +263,7 @@ Emergency Change Objectives:
 * Labels to add at creation for change management :  ~Change ~"CAB::to-review"
 
 ### Dependency Change
-Dependency Change should be filed whenever a dependency is either added, removed or has a major modification for the application, either from the client application point of view or from the backend aspects.
+Dependency Change should be filed whenever a dependency is either added, removed or has a major modification for the application, either from the client application point of view or from the back-end aspects.
 
 * Creation from template direct link  : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency
 * Template : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Change%20Dependency.md
@@ -284,7 +284,7 @@ All changes should be examined by the *CAB* either before or after the change is
 * ~"CAB::to-approve" (default) : This change has not yet been approved by the CAB. [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-approve).
 * ~"CAB::to-review" : This change was performed without approval by the CAB and has not yet been reviewed. [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-review).
 * ~"CAB::to-perform" : All validations have been received, change can be applied. [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-perform) 
-* ~"CAB::refusal" : This change was explicitely refusal [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?scope=all&state=opened&label_name[]=CAB%3A%3Arefusal)
+* ~"CAB::refusal" : This change was explicitly refusal [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?scope=all&state=opened&label_name[]=CAB%3A%3Arefusal)
 
 The process progression can either done manually by removing  and adding the labels, or directly moving from one column to the other in the *CAB* / *Change Board* : [CAB Change Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change)
 
