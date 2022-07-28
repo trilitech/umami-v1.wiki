@@ -54,7 +54,7 @@ snapcraft upload dist/umami_x.y.z.snap
 
 Currently nothing particular as we don't sign the app on windows.
 
-## Upload the binary to package registry
+## Upload a binary to gitlab package registry
 
 See here [Umami's package registry documentation](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/contrib/Umami-packages-registry)
 
@@ -85,7 +85,7 @@ curl
   --upload-file umami-<version>-mac.zip "https://gitlab.com/api/v4/projects/nomadic-labs%2Fumami-wallet%2Fumami/packages/generic/umami/update/umami-<version>-mac.zip?status=default"
 ```
 
-## Create a release
+## Create a release (gitlab)
 
 1. Close [all the issues labeled](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues?sort=updated_desc&state=opened&label_name[]=state::latest+release) ~19703685
 2. Open a [new release](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/releases)
