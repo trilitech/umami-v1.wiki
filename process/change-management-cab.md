@@ -94,10 +94,10 @@ We describe here the different categories of changes and the way they should be 
 
 Changes are validated by the _Change Advisory Board_ who is accountable as a whole for their validation.
 
-Members of the CAB : @picdc @remyzorg @comeh @philippewang.info @SamREye 
+Members of the CAB : @sagotch @leoparis89 @comeh @philippewang.info @SamREye 
 
 For Umami, the CAB team is defined so that it covers the 3 main areas of the project :
-- **Development** : @remyzorg or **TBD** (formerly @picdc ) 
+- **Development** :  @sagotch or @leoparis89 (formerly @picdc , @remyzorg) 
 - **Operation** : @comeh or @philippewang.info 
 - **Business** : @SamREye 
 
