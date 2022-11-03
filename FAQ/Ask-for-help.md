@@ -4,11 +4,11 @@ There are various ways to ask for help with the Tezos Umami Wallet :
 
 
 ## :e-mail: E-mail
- Open a request by e-email to the umami support address [umami-support@nomadic-labs.com](mailto:umami-support@nomadic-labs.com)
+ Ask for help by e-mail to the umami support address [umami-support@nomadic-labs.com](mailto:umami-support@nomadic-labs.com)
 <!-- [support address](mailto:incoming+nomadic-labs-umami-wallet-umami-20392089-issue-@incoming.gitlab.com) -->
 
-## :open_file_folder:   File an gitlab issue
- Open a support issue directly on gitlab : [open an issue](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+## :open_file_folder: File an gitlab issue
+ Open a support issue directly on gitlab : [open an support issue](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
 
 
 ## :speech_balloon: Slack channel on tezos-dev
