@@ -23,7 +23,6 @@ This makes sure that the page is correctly classified on the wiki.
 
 ![image](uploads/ba93588664400c8c3fd5cb13613c0fb9/image.png)
 
-N
 * **Step 4** : Write your page
 
   * **Step 4.1** template suggestion
