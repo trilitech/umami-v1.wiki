@@ -24,7 +24,9 @@ Contact the Umami team through one of the existing channels : [FAQ/Ask-for-help]
 > ![image](uploads/ba93588664400c8c3fd5cb13613c0fb9/image.png)
 
 * **Step 4** : Write your page
-  * **Step 4.1** template suggestion You can for example start with the following template.
+  * **Step 4.1** template suggestion
+
+You can use the following template to structure your wiki FAQ page :
 
 ```
 [[_TOC_]] 
@@ -41,11 +43,13 @@ Contact the Umami team through one of the existing channels : [FAQ/Ask-for-help]
 <!-- If a solution is known, step by step how to resolve the problem -->
 ```
 
-* **Step 4.2** : How to use the template Edit in `source mode`/`markdown` and copy the following text).
+* **Step 4.2** : How to use the template 
+ 
+Edit in `source mode`/`markdown` and copy the template before).
 
 > ![image](uploads/806ee5c319d2df5831ffd224d2981522/image.png)
 
 * **Step 4.3** : Edit relevant parts of the page
 * A new FAQ can be created as soon as at least 1 workaround of 1 solution is found.
-* If any of the template sections is not relevant, delete or comment it out with `<!-- what is to be hidden -->`.
-* If multiple solutions or multiple workarounds are known for the same problem and cause, add them to the same FAQ page (new or edited).
+* If any of the template sections is not relevant, delete or comment it with `<!-- what is to be hidden -->`.
+* If multiple solutions or multiple workarounds are known for the same problem and cause, add them to the same FAQ page (edit an already existing page if the problem and cause already have their FAQ).
