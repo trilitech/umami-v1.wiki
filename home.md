@@ -1,3 +1,5 @@
+Table of Contents
+
 [[_TOC_]]
 
 <hr/>
@@ -12,7 +14,6 @@ Frequently asked questions and recurring support request answers.
 
 - [FAQ/Ask-for-help](FAQ/Ask-for-help)
 - [FAQ/How-to-create-a-new-FAQ](FAQ/How-to-create-a-new-FAQ)
-
 - [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
 - [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
 
