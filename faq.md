@@ -1,4 +1,4 @@
-# List of FAQ pages :
+# List of Knowledge base - FAQ pages :
 
 - [FAQ/Ask-for-help](FAQ/Ask-for-help)
 - [FAQ/How-to-create-a-new-FAQ](FAQ/How-to-create-a-new-FAQ)
