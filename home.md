@@ -12,10 +12,11 @@ Table of Contents
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
 
+- [faq/](faq) : list of all FAQ pages
+
+Generic pages :
 - [FAQ/Ask-for-help](FAQ/Ask-for-help)
 - [FAQ/How-to-create-a-new-FAQ](FAQ/How-to-create-a-new-FAQ)
-- [FAQ/Umami Password Reset](FAQ/Umami Password Reset)
-- [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
 
 <hr/> 
 
@@ -40,6 +41,9 @@ Frequently asked questions and recurring support request answers.
 <hr/>
 
 # [Processes information](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/process/)
+This folder contains policies that are to be adhered to by members of Team Umami, in order to ensure quality of the Umami system and to limits its risk exposure.
+
+[process/](process)
 - [Operations Handbook](process/operations handbook)
 - [Incident Management Policy](process/incident management)
 - [Change Management (CAB)](process/change-management-cab)
