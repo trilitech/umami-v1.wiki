@@ -2,7 +2,7 @@
 
 # TL;DR 
 The link to add the Umami repo as an fdroid compatible repo is the following :
-[fdroid.umamiwallet.com/repo](fdroid.umamiwallet.com/repo)
+[fdroid.umamiwallet.com/repo?fingerprint=82EC3725EC7D8F54F740E5DA9E8CF66BBE4ECACC2FA6B7B41AE5B6FE29F754EF](fdroid.umamiwallet.com/repo?fingerprint=82EC3725EC7D8F54F740E5DA9E8CF66BBE4ECACC2FA6B7B41AE5B6FE29F754EF)
 
 # Context
 F-droid is an android marketplace for open-source projects.
