@@ -1,6 +1,6 @@
 # List of Knowledge base - FAQ pages :
 
-- [FAQ/Ask-for-help](FAQ/Ask-for-help)
-- [FAQ/How-to-create-a-new-FAQ](FAQ/How-to-create-a-new-FAQ)
+- [FAQ/Ask for help](FAQ/Ask-for-help)
+- [FAQ/How to create a new FAQ](FAQ/How-to-create-a-new-FAQ)
 - [FAQ/How to change your password](FAQ/How-to-change-your-password)
 - [FAQ/Error 429 Too many Requests](FAQ/Error-429---Too-many-Requests)
