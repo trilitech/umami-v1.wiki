@@ -1,3 +1,4 @@
+<div align="center" >
 Quick links (change creation from template) :
 
 |change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
@@ -8,7 +9,9 @@ Quick links (issues boards for CAB meetings) :
 |Review Board :| [CAB Review Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) |
 |---|---|---|---|
 
+</div>
 
+----------------
 
 ### How to determine which type of change ?
 <div align="center">
@@ -63,6 +66,9 @@ qbiz  -->|no| cc
 
 </div>
 
+----------------
+
+<div align="center">
 Quick links (change creation from template) :
 
 |change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
@@ -73,7 +79,7 @@ Quick links (issues boards for CAB meetings) :
 |Review Board :| [CAB Review Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) |
 |---|---|---|---|
 
-
+</div>
 
 # Change Management & Change Advisory Board process
 
@@ -314,6 +320,17 @@ During the _CAB meeting_ :
    * **Goal** : go through each issue in the list ~"/CAB::to-approve" and move them to ~"CAB::to-perform" once all approvals are granted (cf. metadata section).
 
 
+----------------
+
+<div align="center">
+Quick links (change creation from template) :
+
+|change requests creation :| [Configuration Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Configuration) | [Regular Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Regular) | [Schedule Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Scheduled) | [Emergency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Emergency) | [Dependency Change](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Change%20Dependency)
+|---|---|---|---|---|---| 
+
+Quick links (issues boards for CAB meetings) :
 
 |Review Board :| [CAB Review Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) |
 |---|---|---|---|
+
+</div>
