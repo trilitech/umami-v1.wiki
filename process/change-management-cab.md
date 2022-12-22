@@ -5,8 +5,9 @@ Quick links (change creation from template) :
 
 Quick links (issues boards for CAB meetings) :
 
-|Review Board :| [CAB Review Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2805650?&label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change) |
+|Review Board :| [CAB Review Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) |
 |---|---|---|---|
+
 
 
 ### How to determine which type of change ?
@@ -69,7 +70,7 @@ Quick links (change creation from template) :
 
 Quick links (issues boards for CAB meetings) :
 
-|Review Board :| [CAB Review Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2805650?&label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change) |
+|Review Board :| [CAB Review Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) |
 |---|---|---|---|
 
 
@@ -286,10 +287,10 @@ All changes should be examined by the *CAB* either before or after the change is
 * ~"CAB::to-perform" : All validations have been received, change can be applied. [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-perform) 
 * ~"CAB::refusal" : This change was explicitly refusal [(find matching issues here)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?scope=all&state=opened&label_name[]=CAB%3A%3Arefusal)
 
-The process progression can either done manually by removing  and adding the labels, or directly moving from one column to the other in the *CAB* / *Change Board* : [CAB Change Board](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change)
+The process progression can either done manually by removing  and adding the labels, or directly moving from one column to the other in the *CAB* / *Change Board* : [CAB Change Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change)
 
 ### Actions by the CAB 
-The [CAB Changes](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change) issue board is configured to ease this approval process :
+The [CAB Changes](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) issue board is configured to ease this approval process :
 * issues created from the template contain labels that will push issues to either the [(CAB::to-approve)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-approve) or [(CAB::to-review)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-review) column, and the CAB members should push them to either [(CAB::to-perform)](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/issues?label_name%5B%5D=CAB%3A%3Ato-perform)  or "Close" depending on the case.
 
 
@@ -305,12 +306,14 @@ Once the change has been performed, the issue can be closed without further acti
 
 ### CAB meetings
 During the _CAB meeting_ :
-* Review remaining issues in the "CAB Review" board : https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2805650?&label_name[]=CAB%3A%3Ato-review
+* Review remaining issues in the "CAB Review" board : https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review
    * **Goal** : empty this board, including the "closed" column, by removing all the "CAB::to-review" labels; 
    * **Quick action** : `/unlabel ~"CAB::to-review"` should be done once all reviews checkboxes are checked (cf. metadata section of each issue).
 
-* Approve / discuss "CAB Changes" board  in https://gitlab.com/nomadic-labs/umami-wallet/umami/-/boards/2742590?&label_name[]=Change
+* Approve / discuss "CAB Changes" board  in https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change
    * **Goal** : go through each issue in the list ~"/CAB::to-approve" and move them to ~"CAB::to-perform" once all approvals are granted (cf. metadata section).
 
 
 
+|Review Board :| [CAB Review Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139987?label_name[]=CAB%3A%3Ato-review) | Approval Board :| [CAB Changes Board](https://gitlab.com/groups/nomadic-labs/umami-wallet/-/boards/5139907?label_name[]=Change) |
+|---|---|---|---|
