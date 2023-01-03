@@ -14,19 +14,20 @@ There are two settings you need to specify:
     - Mezos URL: `https://api.umamiwallet.com/mainnet`
     - Node URL: `<the node of you choice>`
 
-As an example, here are a few public nodes Umami usually connects to on mainnet.
-
-```
-https://mainnet.smartpy.io/
-https://mainnet-tezos.giganode.io
-https://api.tez.ie/rpc/mainnet/
-https://rpc.tzbeta.net/
-https://teznode.letzbake.com
-https://mainnet.tezrpc.me/
-```
+    As an example, here are a few public nodes Umami usually connects to on mainnet:`https://mainnet.smartpy.io/`
+<br />
+`https://mainnet-tezos.giganode.io`
+<br />
+`https://api.tez.ie/rpc/mainnet/`
+<br />
+`https://rpc.tzbeta.net/`
+<br />
+`https://teznode.letzbake.com`
+<br />
+`https://mainnet.tezrpc.me/`
 
 3. Then be sure to have this network selected by checking it.
 
 Here's an example:
 
-![image](/uploads/5b598932b300d22e9359dc38524bb6a6/image.png)
+![Capture_d_écran_2023-01-03_à_11.31.34](uploads/7f0004a163f4b24133aa2ccebb1e41da/Capture_d_écran_2023-01-03_à_11.31.34.png)
