@@ -7,7 +7,7 @@ Table of Contents
 # User Documentation
 
 - [Batch File Format Specifications](doc/Batch File Format Specifications)
-- [Adding a custom network](doc/Custom Network Creation)
+- [Managing networks](doc/Custom Network Creation)
 
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
