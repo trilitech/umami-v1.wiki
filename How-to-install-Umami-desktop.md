@@ -9,8 +9,8 @@
 
 3. Click on "Download now"
 
+![Screenshot_2023-01-04_at_17.16.28](uploads/4c9471523730c537e64a04c727b17750/Screenshot_2023-01-04_at_17.16.28.png)
 
-![Capture_d_écran_2023-01-04_à_16.54.36](uploads/b5e27b79e0a46ed3ddea7f07ea76f3f8/Capture_d_écran_2023-01-04_à_16.54.36.png)
 
 4. On the pop up, click “Open”
 
