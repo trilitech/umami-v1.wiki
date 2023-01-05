@@ -5,7 +5,7 @@ Table of Contents
 <hr/>
 
 # User Documentation
-
+- [How to install Umami](doc/How to install Umami)
 - [Batch File Format Specifications](doc/Batch File Format Specifications)
 - [Managing Networks](doc/Managing Networks)
 
