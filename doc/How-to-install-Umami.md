@@ -32,5 +32,5 @@
 2. Open F-Droid, go to Settings/Repositories and add a repository. 
 Both Repository address and Fingerprint fields should be automatically filled from your clipboard.<br />
 The fingerprint (SHA-256) of the repository signing key is:
-82 EC 37 25 EC 7D 8F 54 F7 40 E5 DA 9E 8C F6 6B BE 4E CA CC 2F A6 B7 B4 1A E5 B6 FE 29 F7 54 EF 
+`82 EC 37 25 EC 7D 8F 54 F7 40 E5 DA 9E 8C F6 6B BE 4E CA CC 2F A6 B7 B4 1A E5 B6 FE 29 F7 54 EF`
 
