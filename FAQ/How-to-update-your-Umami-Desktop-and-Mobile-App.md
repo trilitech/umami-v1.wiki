@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-## Desktop / Windows-MacOS
+## Desktop /
 
 * **Step 1** : Go to Settings 
 ![image](uploads/c73b9a493e2ca11adb8f748c6c755439/image.png)
