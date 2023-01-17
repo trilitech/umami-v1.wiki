@@ -29,7 +29,7 @@
 * **Step 3** : Click the Update button
 
 _Please Note:_
-To protect your keys to the wallet/accounts, the application does suggest that you keep the mnemonic (a.k.a. the recovery phrase--a.k.a. the 24 words), which is shown to the user when creating a wallet.
+To protect your keys to the wallet/accounts, the application does suggest keeping the mnemonic (a.k.a. the recovery phrase--a.k.a. the 24 words), which is shown to the user when creating a wallet.
 
-So long as you have that, you will be able to (re-)load your accounts on Umami (or even other wallets), even if all other data is lost (e.g. if your device becomes inoperable, etc.). Please keep in mind though, that if someone else had your mnemonic... they could also gain access to your accounts... so please keep the mnemonic secure.
+So, as long as you have your recovery phrase with you, you will be able to (re-)load your accounts on Umami (or even other wallets), even if all other data is lost (e.g. if your device becomes inoperable, etc.). However, Please keep in mind that you should not be sharing it with anyone. If someone else gets access to your mnemonic... they could also gain access to your accounts... so please keep the mnemonic secure.
 If you want to learn more on the subject of keys/accounts or other Umami related topics, we have a Medium channel with several articles: https://medium.com/umamiwallet
