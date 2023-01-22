@@ -5,7 +5,7 @@
 Not all DApps necessarily have the same pairing. So, experience may vary from one app to the other.
 
 **Step 1** : Every pairing starts by visiting the DApp, and clicking on the button that typically says: “Connect/Sync your Wallet.”
-![image3](uploads/ce103711d1348c44deac12c0945174ba/image3.png)
+![image3](uploads/ce103711d1348c44deac12c0945174ba/image3.png )
 
 **Step 2** : If the DApps you’re connecting to has more recent integration of Beacon, you will easily see Umami in the list of wallets.
 ![image6](uploads/54011b7bcf607d7e0e7359ab554873c4/image6.png)
@@ -25,19 +25,19 @@ Not all DApps necessarily have the same pairing. So, experience may vary from on
 ## Mobile
 
 **Step 1** : However, every pairing starts by visiting the DApp, and clicking on the button that typically says: “Connect/Sync your Wallet.”
-![image](uploads/1e9058329816701b551112cb9beaa7dd/image.png)
+![]()<img src="uploads/1e9058329816701b551112cb9beaa7dd/image.png"  width="300">
 
 **Step 2** : If the DApps you’re connecting to has more recent integration of Beacon, you will easily see Umami in the list of wallets, if not, click on the "Pair wallet on another device"
-![image](uploads/e321d1517e0cada7001696f6b0551475/image.png)
+![]()<img src="uploads/e321d1517e0cada7001696f6b0551475/image.png"  width="300">
 
 **Step 3** : Copy the QR code by clicking on it
-![image](uploads/11520914ef56850508016acc6a6898c3/image.png)
+![]()<img src="uploads/11520914ef56850508016acc6a6898c3/image.png"  width="300">
 
 **Step 4** : Open the Umami mobile app, go to Setting, and paste the code
 ![image](uploads/d65c1d171840ba4b52788bda8d0fb720/image.png)
 
 **Step 5** : Click Accept
-![image](uploads/7b305a2d07fb82022a95c9664d745dc3/image.png)
+![]()<img src="uploads/7b305a2d07fb82022a95c9664d745dc3/image.png"  width="300">
 
 The connection is now established between the DApp and Umami wallet. 
-![image](uploads/635fe46924d063d56f06335e6d3e0676/image.png)
+![]()<img src="uploads/635fe46924d063d56f06335e6d3e0676/image.png"  width="300">
