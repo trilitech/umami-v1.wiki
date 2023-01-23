@@ -1,3 +1,10 @@
+<div align="center" >
+  
+| Quick links (creation from template): | [Incident Post-Mortem](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Incident%20Post-Mortem) | [Incident Report](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=incident) (initial) | [Known Incident Report](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=known%20incident) |     
+|---|---|---|---|
+
+</div>
+
 [[_TOC_]]
 # Nomadic Labs - Umami Wallet: Incident Management Policy
 
@@ -54,7 +61,7 @@ Monitoring Rules are defined in [here](https://gitlab.com/nomadic-labs/umami-wal
 Before filing an incident report, if there are any doubt, follow the checklist to ensure you are in fact dealing with an incident:
 
  - [ ] 1. the situation impacts the live production environment
- - [ ] 2. the situation impacts the users access to mainnet chain services or assets
+ - [ ] 2. the situation impacts the users access to `mainnet` chain services or assets
  - [ ] 3. the situation is severe or it carries a high risk; in that **any** of the following is true:
    - [ ] it will/may lead to users being unable to view their assets
    - [ ] it will/may lead to users being unable to access their assets
@@ -71,19 +78,30 @@ If you can tick boxes 1, 2, 3, and 4--you have uncovered an Incident.
 
 The Incident Report ("IR") is intended to document what is known, at the time of discovery, about the nature of the Incident.
 
+<div align="center" >
+
+| Quick links (creation from template): | [Incident Report](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=incident) (initial) | [Known Incident Report](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=known%20incident) |     
+|---|---|---|
+
+</div>
+
 ### How to File
 
 1. File a New Issue in the Umami main repository
 2. Select "Issue Type" as "Incident"
-3. Choose "Incident Report" template in "Description" field
+3. Choose "Incident Report" template in "Description" field 
 4. Fill out the details
-5. Add the ~incident * label 
+5. Add the ~incident label 
 6. Submit Issue
-7. Notify IRT in Slack channel: #umami-incidents
+7. Notify the Incident Response Team in Slack channel: `#umami-incidents` with a ping `@channel`
+
+
+In the case of incident where the cause is known (recurring incident), you can fill in a _known incident_ report, making sure to link it to an existing Change request (that has been filled as part of the initial incident) and to the initial Incident Report.
+
 
 ### Composition of an Incident Report
 
-The actual template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/templates/-/blob/master/.gitlab/issue_templates/Incident%20Request.md), but it's general content is as follows:
+The actual template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/templates/-/blob/main/.gitlab/issue_templates/incident.md), but it's general content is as follows:
 
  * How the INC was discovered?
  * What is the nature of the INC?
@@ -136,10 +154,16 @@ A review of the Incident and its handling is to be performed, in order to:
  * assess whether a feature request is appropriate
 
 ### Filing an Incident Post Mortem ("IPM")
+<div align="center" >
+  
+| Quick links (creation from template): | [Incident Post-Mortem](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Incident%20Post-Mortem)  
+|---|---|
+
+</div>
 
 In the ~incident  ticket, add a final report in the end as a comment.
 
-The template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/templates/-/blob/master/.gitlab/issue_templates/Incident%20Port-Mortem.md), but it's general content is as follows:
+The template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/templates/-/blob/main/.gitlab/issue_templates/Incident%20Port-Mortem.md), but it's general content is as follows:
 
  * What is the root cause analysis of the INC?
  * What was the actual adverse impact of the INC?
@@ -179,3 +203,11 @@ Each _Incident Post Mortem_ is to be discussed, reviewed and approved by managem
 | Decide how to handle INC | IRT | PM | SME | - |
 | File Emergency CHG | IRT | PM | SME | - |
 | Post-Mortem | IRT | PM | SME | - |
+
+
+<div align="center" >
+  
+| Quick links (creation from template): | [Incident Post-Mortem](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=Incident%20Post-Mortem) | [Incident Report](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=incident) (initial) | [Known Incident Report](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issue[assignee_id]=&issuable_template=known%20incident) |     
+|---|---|---|---|
+
+</div>
