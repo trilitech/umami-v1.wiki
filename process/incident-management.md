@@ -1,6 +1,5 @@
-# Nomadic Labs - Umami Wallet
-
-# Incident Management Policy
+[[_TOC_]]
+# Nomadic Labs - Umami Wallet: Incident Management Policy
 
 ## Introduction
 
@@ -21,7 +20,7 @@ The Incident Management Policy prescribes a process with which to address Incide
 The Incident Management Process is as follows--from a high level perspective:
 
 ```mermaid
-graph TD
+graph LR
   0.Identify --> 1.Report --> 2.Resolve --> 3.Review;
 ```
 
@@ -74,17 +73,17 @@ The Incident Report ("IR") is intended to document what is known, at the time of
 
 ### How to File
 
-1. File a New Issue in the Umami main repo
+1. File a New Issue in the Umami main repository
 2. Select "Issue Type" as "Incident"
 3. Choose "Incident Report" template in "Description" field
 4. Fill out the details
-5. Add the **INC** label
+5. Add the ~incident * label 
 6. Submit Issue
 7. Notify IRT in Slack channel: #umami-incidents
 
-### Composition of an IR
+### Composition of an Incident Report
 
-The acutal template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Incident%20Request.md), but it's general content is as follows:
+The actual template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/templates/-/blob/master/.gitlab/issue_templates/Incident%20Request.md), but it's general content is as follows:
 
  * How the INC was discovered?
  * What is the nature of the INC?
@@ -93,28 +92,28 @@ The acutal template is stored [here](https://gitlab.com/nomadic-labs/umami-walle
 
 ## Incident Response
 
-Once the IR is filed, the INC must be handled appropriately--this becomes the responibility of the IRT.
+Once the _Incident Report_ is filed, the INC must be handled appropriately--this becomes the responibility of the IRT.
 
-### IRT Composition
+### Incident Response Team Composition
 
-The Incident Response Team ("IRT") is as follows:
+The _Incident Response Team_ ("IRT") is as follows:
 
- * Product Manager (Samuel), or Development Lead as backup (Remy)
- * Development Lead (Remy), or Pierrick as backup
- * Operations Lead (Corentin), or Philippe as backup
- * Relevent SME (whoever is most informed on technical implications)
+ * **Product Manager** (Boubacar), or Development Lead as backup 
+ * **Development Lead** (Julien, Lev)
+ * **Operations Lead** (Corentin), or Philippe as backup
+ * Relevent Subject Matter expert (whoever is most informed on technical implications)
 
 Note: in Product Manager's absence, Development Lead can only act as one role--hence, the Development Lead backup must also be consulted.
 
-### Handling of INC
+### Handling of an ~incident 
 
-The IRT must discuss how best to handle the INC, which may be in multiple steps.
+The Incident Response Team must discuss how best to handle the Incident, which may be in multiple steps.
 
-The Incident (if handled) is to be handled by filing a separate ticket for an Emergence Change ("CHG").
+The Incident (if handled) is to be handled by filing a separate ticket for an Emergence Change ( ~"Change::Emergency"  )
 
 #### Incident Handling Checklist
 
-The IRT should ask themselves the following questions
+The _Incident Response Team_ should ask themselves the following questions
 
  - [ ] Is the proposed solution the minimally risky approach?
  - [ ] Does the proposed solution include more changes than necessary?
@@ -129,45 +128,45 @@ The CHG filed to handle the INC at issue, may be successfully verified, but may 
 
 ## Incident Post-Mortem ("IPM")
 
-A review of the INC and its handling is to be performed, in order to:
+A review of the Incident and its handling is to be performed, in order to:
 
- * assess whether a follow up CHG is necessary
- * assess whether the INC handling was appropriate
+ * assess whether a follow up ~Change  is necessary
+ * assess whether the ~incident  handling was appropriate
  * assess whether a policy change is recommended
  * assess whether a feature request is appropriate
 
-### Filing an IPM
+### Filing an Incident Post Mortem ("IPM")
 
-In the INC ticket, add a final report in the end as a comment
+In the ~incident  ticket, add a final report in the end as a comment.
 
-The template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/blob/master/.gitlab/issue_templates/Incident%20Port-Mortem.md), but it's general content is as follows:
+The template is stored [here](https://gitlab.com/nomadic-labs/umami-wallet/templates/-/blob/master/.gitlab/issue_templates/Incident%20Port-Mortem.md), but it's general content is as follows:
 
  * What is the root cause analysis of the INC?
  * What was the actual adverse impact of the INC?
  * Are there follow up recommendations?
 
-### IPM Meeting
+### _Incident Post Mortem_ Meeting
 
-A weekly IPM meeting is to be held.
+A weekly _Incident Post Mortem_ meeting is to be held.
 
-Prior to the meeting, the IPM(s) should have been filed for review.
+Prior to the meeting, the Incident Post Mortem(s) should have been filed for review.
 
-Each IPM is to be discussed, reviewed and approved by management.
+Each _Incident Post Mortem_ is to be discussed, reviewed and approved by management.
 
-#### IPM Meeting Agenda Checklist
+#### _Incident Post Mortem_ Meeting Agenda Checklist
 
- - [ ] Could the INC have been handled better?
+ - [ ] Could the ~incident  have been handled better?
  - [ ] Are the alerts defined appropriately?
- - [ ] Is there another test case/scenario to add to prevent/catch a similar INC from occuring?
- - [ ] Is there an infrastructure change or a code change that would prevent the INC reoccurence?
- - [ ] Is there an infrastructure change or a code change that would enhance the ability to handle a similar INC?
+ - [ ] Is there another test case/scenario to add to prevent/catch a similar ~incident  from occuring?
+ - [ ] Is there an infrastructure change or a code change that would prevent the ~incident  reoccurence?
+ - [ ] Is there an infrastructure change or a code change that would enhance the ability to handle a similar ~incident ?
 
 ## RACI (Responsible Accountable Consult Inform) Chart
 
 | Party Abbr. | Title | Member(s) |
 |--|--|--|
-| PM | Product Manager | Samuel, or Remy as backup |
-| DL | Development Lead | Remy, or Pierrick as backup |
+| PM | Product Manager | @bsall Boubacar, (@SamREye Samuel as backup) |
+| DL | Development Lead | Julien @sagotch  or Lev @leoparis89 |
 | OM | Operations Manager | Corentin, or Philippe as backup |
 | IRT | Incident Response Team | PM, DL and OM |
 | SME | Subject Matter Expert | Whoever is most appropriately knowledgeable and available member for an ongoing incident |
