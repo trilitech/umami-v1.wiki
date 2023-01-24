@@ -29,7 +29,7 @@ Contact the Umami team through one of the existing channels : [FAQ/Ask-for-help]
 ### **Step 4** : Write your page
 #### **Step 4.1** template suggestion
 
-You can use the following template to structure your wiki FAQ page :
+Use the following template to structure your wiki FAQ pages :
 
 ```markdown
 [[_TOC_]] 
