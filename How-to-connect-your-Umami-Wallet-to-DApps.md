@@ -1,27 +1,44 @@
 [[_TOC_]]
 
 ## Desktop
-
+***
 Not all DApps necessarily have the same pairing. So, experience may vary from one app to the other.
 
 **Step 1** : Every pairing starts by visiting the DApp, and clicking on the button that typically says: “Connect/Sync your Wallet.”
+***
+***
 ![image3](uploads/ce103711d1348c44deac12c0945174ba/image3.png ){width=50%}
-
+***
+***
 **Step 2** : If the DApps you’re connecting to has more recent integration of Beacon, you will easily see Umami in the list of wallets.
+***
+***
 ![image6](uploads/54011b7bcf607d7e0e7359ab554873c4/image6.png){width=50%}
-
+***
+***
 **Step 3** : After clicking on Umami Wallet, The DApp will start establishing connection with your Wallet.
+***
+***
 ![image5](uploads/9a0006933bd76b032c13cd3eb16e61b4/image5.png){width=50%}
-
+***
+***
 **Step 4** : Umami will then open and a pop-up message will appear as follows: 
+***
+***
 ![image1](uploads/ee56e90a0daf41385642728bc5fc235f/image1.png){width=50%}
-
+***
+***
 **Step 5** : Click on Allow. Another Pop up will appear with a signature request. Verify if the information is correct and click Continue.
+***
+***
 ![image4](uploads/94f5ca2b4a232a01d91bef9a5508b7f5/image4.png){width=50%}
-
+***
+***
 **Step 6** : This is the simplest form of pairing. You can now start to enjoy your Umami integration to the DApp.
+***
+***
 ![image2](uploads/00d2026852025b5e655ca50ce369d2a3/image2.png){width=30%}
-
+***
 ## Mobile
 ***
 **Step 1** : However, every pairing starts by visiting the DApp, and clicking on the button that typically says: “Connect/Sync your Wallet.”
