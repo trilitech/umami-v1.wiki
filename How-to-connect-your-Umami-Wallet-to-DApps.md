@@ -7,7 +7,7 @@ Not all DApps necessarily have the same pairing. So, experience may vary from on
 **Step 1** : Every pairing starts by visiting the DApp, and clicking on the button that typically says: “Connect/Sync your Wallet.”
 ***
 ***
-![image3](uploads/ce103711d1348c44deac12c0945174ba/image3.png ){width=50%}
+![image3](uploads/ce103711d1348c44deac12c0945174ba/image3.png ){width=100%}
 ***
 ***
 **Step 2** : If the DApps you’re connecting to has more recent integration of Beacon, you will easily see Umami in the list of wallets.
