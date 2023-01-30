@@ -24,8 +24,7 @@ Here are a few public nodes Umami usually connects to on mainnet:
 2. Click ‘Delete’
 ![Capture_d_écran_2023-01-03_à_13.04.28](uploads/ef876e238e090f7e0fc0443acc6780ea/Capture_d_écran_2023-01-03_à_13.04.28.png)
 
-<br />
-<br />
+----
 
 Need further assistance? We're happy to help!
 
