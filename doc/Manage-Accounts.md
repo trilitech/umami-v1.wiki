@@ -9,7 +9,7 @@ During your first installation of Umami desktop or following an offboarding, you
 - [Create a New Secret](#create-a-new-secret)
 - [Import a Secret with a Recovery Phrase](#import-a-secret-with-a-recovery-phrase)
 - [Restore from Backup File](#restore-from-backup-file)
-- [Connect a Ledger Device](#connect-a-ledger-device-)
+- [Connect a Ledger Device](#connect-a-ledger-device-%EF%B8%8F)
 - [Sign up or Sign in with Google](#sign-up-or-sign-in-with-your-google-account)
 
 You will be guided through each process if you select it.
