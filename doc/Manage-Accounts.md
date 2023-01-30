@@ -48,7 +48,7 @@ During your first installation of Umami mobile or if you have offboarded Umami m
 ![KB_-_Desktop_-_Recovery_phrase_censored](uploads/14fec803580c74f22e04277d684b881c/KB_-_Desktop_-_Recovery_phrase_censored.png)
 3. Verify that you have properly recorded your recovery phrase by entering the words corresponding to each sequence number.
 ![KB_-_Desktop_-_Create_new_secret_-_Verify](uploads/01e29af4bbc2f31e2ecfec97a5a98f0a/KB_-_Desktop_-_Create_new_secret_-_Verify.png)
-4. Specify a custom derivation path or leave as it is and click **Continue**.
+4. Specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F) or leave as it is and click **Continue**.
 ![KB_-_Desktop_-_Create_new_secret_-_Derivation_path](uploads/26601a020f4991934243729f3373b488/KB_-_Desktop_-_Create_new_secret_-_Derivation_path.png)
 5. Optional. Select a storage location for a backup file. You can either click **Browse for folder** or enter the folder’s pathname. Click **Continue**. You may also skip this step by clicking **Set up later in settings**. You will be able to create a backup file later on in the Settings tab.
 ![KB_-_Desktop_-_Create_new_secret_-_Storage_location](uploads/62f31a0ad4d43e4ce218b93e0e8b70e0/KB_-_Desktop_-_Create_new_secret_-_Storage_location.png)
@@ -78,7 +78,7 @@ Umami support various recovery phrase lengths: 12, 15, 18, 21 or 24 words. This 
 2. In the entry form, select the correct recovery phrase format.
 ![KB_-_Desktop_-_Import_secret_-_Recovery_phrase_format](uploads/0283ba6486685f25568135af1342f612/KB_-_Desktop_-_Import_secret_-_Recovery_phrase_format.png)
 3. Enter the words that compose the recovery phrase.
-4. Optional. Click **Customize Derivation Path** if you want to specify a custom derivation path.
+4. Optional. Click **Customize Derivation Path** if you want to specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F).
 5. Set a password that will protect your wallet.
 
 ----
@@ -118,7 +118,7 @@ This option is available only during your first installation of Umami or if you 
 3. On the Ledger device, confirm the public key export.
 5. In Umami desktop, a popup displaying the list of accounts opens.
 ![KB_-_Desktop_-_Ledger_-_Accounts_list](uploads/72b6a60e99ab992525e9d2eb31779d73/KB_-_Desktop_-_Ledger_-_Accounts_list.png)
-6. Optional. Click **Advanced Options** if you want to select a derivation scheme or specify a custom derivation path. Then click **Verify Accounts** and check the accounts you are about to import.
+6. Optional. Click **Advanced Options** if you want to [select a derivation scheme](#set-a-derivation-scheme-%EF%B8%8F) or specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F). Then click **Verify Accounts** and check the accounts you are about to import.
 7. Click **Import**.
 
 <br>
