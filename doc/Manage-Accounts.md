@@ -33,7 +33,7 @@ During your first installation of Umami mobile or if you have offboarded Umami m
 
 - [Create a New Secret](#mobile--1)
 - [Import a Secret with a Recovery Phrase](#mobile--2)
-- [Import a Secret into Umami Mobile](#import-a-secret-into-umami-mobile-)
+- [Import a Secret into Umami Mobile](#import-a-secret-into-umami-mobile-%EF%B8%8F)
 
 ![mobile_-_onboarding](uploads/f0f82126ecd4d22f1d8ac9ea2ab8257d/mobile_-_onboarding.jpg)
 
