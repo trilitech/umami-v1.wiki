@@ -6,7 +6,7 @@
 
 During your first installation of Umami desktop or following an offboarding, you will have to select one of the following options:
 
-- [Create a New Secret](#desktop--1)
+- [Create a New Secret](#create-a-new-secret)
 - [Import a Secret with a Recovery Phrase](#desktop--2)
 - [Restore from Backup File](#restore-from-backup-file)
 - [Connect a Ledger Device](#connect-a-ledger-device-)
