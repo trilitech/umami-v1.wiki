@@ -6,11 +6,11 @@
 
 During your first installation of Umami desktop or following an offboarding, you will have to select one of the following options:
 
-- Create a New Secret
-- Import a Secret with a Recovery Phrase
-- Restore from Backup File
-- Connect a Ledger Device
-- Sign up or Sign in with Google
+- [Create a New Secret](#desktop--1)
+- [Import a Secret with a Recovery Phrase](#desktop--2)
+- [Restore from Backup File](#restore-from-backup-file-)
+- [Connect a Ledger Device](#connect-a-ledger-device-)
+- [Sign up or Sign in with Google](#sign-up-or-sign-in-with-yout-google-account-)
 
 You will be guided through each process if you select it.
 
@@ -31,9 +31,9 @@ You will also be able to create or import additional secrets and accounts at any
 
 During your first installation of Umami mobile or if you have offboarded Umami mobile previously, you will have to select one of the following options:
 
-- Create a New Secret
-- Import a Secret with a Recovery Phrase
-- Import a Secret into Umami Mobile
+- [Create a New Secret](#mobile--1)
+- [Import a Secret with a Recovery Phrase](#mobile--2)
+- [Import a Secret into Umami Mobile](#import-a-secret-into-umami-mobile-)
 
 ![mobile_-_onboarding](uploads/f0f82126ecd4d22f1d8ac9ea2ab8257d/mobile_-_onboarding.jpg)
 
