@@ -6,6 +6,7 @@ Table of Contents
 
 # User Documentation
 - [How to install Umami](doc/How to install Umami)
+- [Manage Accounts](doc/Manage Accounts)
 - [Batch File Format Specifications](doc/Batch File Format Specifications)
 - [Managing Networks](doc/Managing Networks)
 
