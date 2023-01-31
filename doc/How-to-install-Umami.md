@@ -4,7 +4,7 @@
 
 # Desktop :desktop:
 
-1. Visit https://umamiwallet.com/
+1. Visit [umamiwallet.com](https://umamiwallet.com/)
 2. Click **Download** in the top menu bar.
 ![Screenshot_2023-01-05_at_12.47.21](uploads/a23095f852982cf32100aa2c42b25d6c/Screenshot_2023-01-05_at_12.47.21.png)
 
@@ -20,7 +20,7 @@
 # Mobile :iphone: 
 
 ## iOS and Android
-1. Visit https://umamiwallet.com/
+1. Visit [umamiwallet.com](https://umamiwallet.com/)
 2. Click on **Download**.
 3. A QR code will appear, tap **click HERE** below and you will be routed to your official app store. <br />
 ![clickhere3.svg](uploads/29541ef2d418529922bcb3bbafac8358/clickhere3.svg)
