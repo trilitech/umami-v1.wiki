@@ -2,8 +2,8 @@
 
 
 
-# Desktop
- 
+# Desktop :desktop:
+
 1. Visit https://umamiwallet.com/
 2. Click **Download** in the top menu bar.
 ![Screenshot_2023-01-05_at_12.47.21](uploads/a23095f852982cf32100aa2c42b25d6c/Screenshot_2023-01-05_at_12.47.21.png)
@@ -17,7 +17,7 @@
 
 <br />
 
-# Mobile
+# Mobile :iphone: 
 
 ## iOS and Android
 1. Visit https://umamiwallet.com/
