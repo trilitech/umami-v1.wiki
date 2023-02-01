@@ -2,7 +2,7 @@ Follow these steps to change your password.
 
 [[_TOC_]]  
 
-# Change your password on your desktop
+# Change your password on your desktop :desktop: 
 
 If you have forgotten your password or would like to change it, there’s no way for you to reset your password.
 
@@ -20,7 +20,7 @@ Please note that offboarding will permanently delete any data from your device, 
 6. Enter your recovery phrase.
 7. Reset your password.
 
-# Change your password on your mobile device
+# Change your password on your mobile device :iphone: 
 
 1. Open your Umami mobile app.
 2. Tap the Settings icon button at the top right corner.
