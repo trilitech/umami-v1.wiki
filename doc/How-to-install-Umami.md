@@ -2,7 +2,7 @@
 
 
 
-# Desktop :desktop:
+# :desktop: Desktop
 
 1. Visit [umamiwallet.com](https://umamiwallet.com/)
 2. Click **Download** in the top menu bar.
@@ -17,7 +17,7 @@
 
 <br />
 
-# Mobile :iphone: 
+# :iphone: Mobile  
 
 ## iOS and Android
 1. Visit [umamiwallet.com](https://umamiwallet.com/)
@@ -34,3 +34,15 @@ Both Repository address and Fingerprint fields should be automatically filled fr
 The fingerprint (SHA-256) of the repository signing key is:
 `82 EC 37 25 EC 7D 8F 54 F7 40 E5 DA 9E 8C F6 6B BE 4E CA CC 2F A6 B7 B4 1A E5 B6 FE 29 F7 54 EF`
 
+<br />
+
+---
+
+<br />
+
+Need further assistance? We're happy to help! 
+
+* :e-mail: [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
+* :open_file_folder: [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+* :speech_balloon: [Ask your question on Umami Slack channel](https://tezos-dev.slack.com/archives/C01TT28QR18)
+<br />
