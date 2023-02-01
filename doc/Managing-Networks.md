@@ -1,6 +1,6 @@
 [[_TOC_]]  
 
-# Add a custom network on your desktop
+# :desktop: Add a custom network on your desktop
 1. Go to Settings > Chain/Network and click 'Add custom network'
 2. Fill out the form
 ![Capture_d_écran_2023-01-03_à_12.11.03](uploads/c9fcc9fd1cfc7077ab0e24825ce68ebe/Capture_d_écran_2023-01-03_à_12.11.03.png)
@@ -14,19 +14,24 @@ Here are a few public nodes Umami usually connects to on mainnet:
    - `https://teznode.letzbake.com`
    - `https://mainnet.tezrpc.me/`
 
-# Switch networks on your desktop
+# :desktop: Switch networks on your desktop
 1. Go to Settings > Chain/Network 
 2. Click a network to select it out of the options available. The network change will happen immediately.
 
-# Remove a custom network on your desktop
+# :desktop: Remove a custom network on your desktop
 1. Go to Settings > Chain/Network and click the bin icon button.
 ![Capture_d_écran_2023-01-03_à_13.23.47](uploads/184736fe71cf73631f640b032ba6aba9/Capture_d_écran_2023-01-03_à_13.23.47.png)
 2. Click ‘Delete’
 ![Capture_d_écran_2023-01-03_à_13.04.28](uploads/ef876e238e090f7e0fc0443acc6780ea/Capture_d_écran_2023-01-03_à_13.04.28.png)
 
-----
+<br />
 
-Need further assistance? We're happy to help!
+---
+<br />
 
-* [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
-* [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+Need further assistance? We're happy to help! 
+
+* :e-mail: [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
+* :open_file_folder: [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+* :speech_balloon: [Ask your question on Umami Slack channel](https://tezos-dev.slack.com/archives/C01TT28QR18)
+<br />
