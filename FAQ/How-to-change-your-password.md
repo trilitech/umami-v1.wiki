@@ -33,9 +33,11 @@ Please note that offboarding will permanently delete any data from your device, 
 
 ---
 <br />
+
 Need further assistance? We're happy to help! 
 
 * :e-mail: [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
 * :open_file_folder: [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+* :speech_balloon: [Ask your question on Umami Slack channel](https://tezos-dev.slack.com/archives/C01TT28QR18)
 
 <br />
