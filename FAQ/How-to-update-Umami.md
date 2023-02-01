@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-## Desktop
+## :desktop: Desktop
 
 * **Step 1** : Go to Settings 
 ![image](uploads/c73b9a493e2ca11adb8f748c6c755439/image.png)
@@ -17,7 +17,7 @@
 * **Step 5** : The latest Version of Umami Desktop will now be installing, wait for the installation to finish and for the app to launch by itself. 
 ![image](uploads/a4faf073733f80bc10c5611e1f518468/image.png)
 
-## Mobile
+## :iphone:  Mobile
 **IOS**
 * **Step 1** : Open the App Store
 * **Step 2** : Search for Umami Wallet
@@ -34,3 +34,14 @@ To protect your keys to the wallet/accounts, the application does suggest keepin
 So, as long as you have your recovery phrase with you, you will be able to (re-)load your accounts on Umami (or even other wallets), even if all other data is lost (e.g. if your device becomes inoperable, etc.). However, Please keep in mind that you should not be sharing it with anyone. If someone else gets access to your mnemonic... they could also gain access to your accounts... so please keep the mnemonic secure.
 
 If you want to learn more on the subject of keys/accounts or other Umami related topics, we have a Medium channel with several articles: https://medium.com/umamiwallet
+
+<br />
+
+---
+<br />
+Need further assistance? We're happy to help! 
+
+* :e-mail: [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
+* :open_file_folder: [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+* :speech_balloon: [Ask your question on Umami Slack channel](https://tezos-dev.slack.com/archives/C01TT28QR18)
+<br />
