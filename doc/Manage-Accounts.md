@@ -350,10 +350,14 @@ Your accounts are still available to be imported in the future.
 2. Select **Offboard Wallet**.
 3. Acknowledge that you have read and understood the disclaimer. Tap **Confirm**.
 
+<br />
 
 ---
+<br />
 
-Need further assistance? We're happy to help!
+Need further assistance? We're happy to help! 
 
-* [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
-* [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+* :e-mail: [Send an e-mail to Umami support](mailto:umami-support@nomadic-labs.com)
+* :open_file_folder: [Open a support issue on Gitlab](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/issues/new?issuable_template=support)
+* :speech_balloon: [Ask your question on Umami Slack channel](https://tezos-dev.slack.com/archives/C01TT28QR18)
+<br />
