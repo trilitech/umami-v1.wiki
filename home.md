@@ -5,10 +5,10 @@ Table of Contents
 <hr/>
 
 # User Documentation
-- [How to Install Umami](doc/How to install Umami)
-- [Manage Accounts](doc/Manage Accounts)
-- [Batch File Format Specifications](doc/Batch File Format Specifications)
-- [Managing Networks](doc/Managing Networks)
+- [How to Install Umami :desktop: :iphone:](doc/How to Install Umami)
+- [Manage Accounts :desktop: :iphone:](doc/Manage Accounts)
+- [Batch File Format Specifications :desktop:](doc/Batch File Format Specifications)
+- [Managing Networks :desktop: :iphone:](doc/Managing Networks)
 
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
