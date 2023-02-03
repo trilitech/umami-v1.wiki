@@ -6,11 +6,11 @@
 
 During your first installation of Umami desktop or following an offboarding, you will have to select one of the following options:
 
-- [Create a New Secret](#create-a-new-secret)
-- [Import a Secret with a Recovery Phrase](#import-a-secret-with-a-recovery-phrase-%EF%B8%8F)
-- [Restore from Backup File](#restore-from-backup-file-%EF%B8%8F)
-- [Connect a Ledger Device](#connect-a-ledger-device-%EF%B8%8F)
-- [Sign up or Sign in with Google](#sign-up-or-sign-in-with-your-google-account-%EF%B8%8F)
+- [Create a New Secret](#desktop-desktop-1)
+- [Import a Secret with a Recovery Phrase](#desktop-desktop-2)
+- [Restore from Backup File](#desktop-restore-from-backup-file)
+- [Connect a Ledger Device](#desktop-connect-a-ledger-device)
+- [Sign up or Sign in with Google](#desktop-sign-up-or-sign-in-with-your-google-account)
 
 You will be guided through each process if you select it.
 
@@ -31,9 +31,9 @@ You will also be able to create or import additional secrets and accounts at any
 
 During your first installation of Umami mobile or if you have offboarded Umami mobile previously, you will have to select one of the following options:
 
-- [Create a New Secret](#mobile--1)
-- [Import a Secret with a Recovery Phrase](#mobile--2)
-- [Import a Secret into Umami Mobile](#import-a-secret-into-umami-mobile-%EF%B8%8F)
+- [Create a New Secret](#iphone-mobile--1)
+- [Import a Secret with a Recovery Phrase](#iphone-mobile--2)
+- [Import a Secret into Umami Mobile](#desktop-import-a-secret-into-umami-mobile)
 
 ![mobile_-_onboarding.svg](uploads/6027d51e03c7532a7df595c7a77ef3f8/mobile_-_onboarding.svg)
 
@@ -48,7 +48,7 @@ During your first installation of Umami mobile or if you have offboarded Umami m
 ![KB_-_Desktop_-_Recovery_phrase_censored.svg](uploads/a1cc7f21b646a0fc7c459bba9849905d/KB_-_Desktop_-_Recovery_phrase_censored.svg)
 3. Verify that you have properly recorded your recovery phrase by entering the words corresponding to each sequence number. <br> 
 ![KB_-_Desktop_-_Create_new_secret_-_verify.svg](uploads/87c132041db42228f9b147158ab90301/KB_-_Desktop_-_Create_new_secret_-_verify.svg)
-4. Specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F) or leave as it is and click **Continue**. <br> 
+4. Specify a [custom derivation path](#desktop-set-a-custom-derivation-path) or leave as it is and click **Continue**. <br> 
 ![KB_-_Desktop_-_Create_new_secret_-_Derivation_path.svg](uploads/c39d8596298c384cf3dd22ca20683554/KB_-_Desktop_-_Create_new_secret_-_Derivation_path.svg)
 5. Optional. Select a storage location for a backup file. You can either click **Browse for folder** or enter the folder’s pathname. Click **Continue**. You may also skip this step by clicking **Set up later in settings**. You will be able to create a backup file later on in the Settings tab. <br> 
 ![KB_-_Desktop_-_Create_new_secret_-_Storage_location.svg](uploads/0a8582dfe91d297c97f36a811bd5514f/KB_-_Desktop_-_Create_new_secret_-_Storage_location.svg)
@@ -78,7 +78,7 @@ Umami support various recovery phrase lengths: 12, 15, 18, 21 or 24 words. This 
 2. In the entry form, select the correct recovery phrase format. <br> 
 ![KB_-_Desktop_-_Recovery_phrase_format.svg](uploads/668ca615b50370b05fa1ad6e3d42e885/KB_-_Desktop_-_Recovery_phrase_format.svg)
 3. Enter the words that compose the recovery phrase.
-4. Optional. Click **Customize Derivation Path** if you want to specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F).
+4. Optional. Click **Customize Derivation Path** if you want to specify a [custom derivation path](#desktop-set-a-custom-derivation-path).
 5. Set a password that will protect your wallet.
 
 ----
@@ -118,7 +118,7 @@ This option is available only during your first installation of Umami or if you 
 3. On the Ledger device, confirm the public key export.
 5. In Umami desktop, a popup displaying the list of accounts opens. <br> 
 ![KB_-_Desktop_-_Ledger_-_Accounts_list](uploads/72b6a60e99ab992525e9d2eb31779d73/KB_-_Desktop_-_Ledger_-_Accounts_list.png)
-6. Optional. Click **Advanced Options** if you want to [select a derivation scheme](#set-a-derivation-scheme-%EF%B8%8F) or specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F). Then click **Verify Accounts** and check the accounts you are about to import.
+6. Optional. Click **Advanced Options** if you want to [select a derivation scheme](#desktop-set-a-derivation-scheme) or specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F). Then click **Verify Accounts** and check the accounts you are about to import.
 7. Click **Import**.
 
 <br>
