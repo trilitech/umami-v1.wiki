@@ -31,8 +31,8 @@ You will also be able to create or import additional secrets and accounts at any
 
 During your first installation of Umami mobile or if you have offboarded Umami mobile previously, you will have to select one of the following options:
 
-- [Create a New Secret](#iphone-mobile--1)
-- [Import a Secret with a Recovery Phrase](#iphone-mobile--2)
+- [Create a New Secret](#iphone-mobile-1)
+- [Import a Secret with a Recovery Phrase](#iphone-mobile-2)
 - [Import a Secret into Umami Mobile](#desktop-import-a-secret-into-umami-mobile)
 
 ![mobile_-_onboarding.svg](uploads/6027d51e03c7532a7df595c7a77ef3f8/mobile_-_onboarding.svg)
