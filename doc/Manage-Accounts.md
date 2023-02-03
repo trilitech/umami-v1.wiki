@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 During your first installation of Umami desktop or following an offboarding, you will have to select one of the following options:
 
@@ -27,7 +27,7 @@ You will also be able to create or import additional secrets and accounts at any
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
 During your first installation of Umami mobile or if you have offboarded Umami mobile previously, you will have to select one of the following options:
 
@@ -35,76 +35,76 @@ During your first installation of Umami mobile or if you have offboarded Umami m
 - [Import a Secret with a Recovery Phrase](#mobile--2)
 - [Import a Secret into Umami Mobile](#import-a-secret-into-umami-mobile-%EF%B8%8F)
 
-![mobile_-_onboarding](uploads/f0f82126ecd4d22f1d8ac9ea2ab8257d/mobile_-_onboarding.jpg)
+![mobile_-_onboarding.svg](uploads/6027d51e03c7532a7df595c7a77ef3f8/mobile_-_onboarding.svg)
 
 <br>
 
 ## Create a New Secret
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 1. Click **Create New Secret**.
-2. Record your 24-words recovery phrase.
-![KB_-_Desktop_-_Recovery_phrase_censored](uploads/14fec803580c74f22e04277d684b881c/KB_-_Desktop_-_Recovery_phrase_censored.png)
-3. Verify that you have properly recorded your recovery phrase by entering the words corresponding to each sequence number.
-![KB_-_Desktop_-_Create_new_secret_-_Verify](uploads/01e29af4bbc2f31e2ecfec97a5a98f0a/KB_-_Desktop_-_Create_new_secret_-_Verify.png)
-4. Specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F) or leave as it is and click **Continue**.
-![KB_-_Desktop_-_Create_new_secret_-_Derivation_path](uploads/26601a020f4991934243729f3373b488/KB_-_Desktop_-_Create_new_secret_-_Derivation_path.png)
-5. Optional. Select a storage location for a backup file. You can either click **Browse for folder** or enter the folder’s pathname. Click **Continue**. You may also skip this step by clicking **Set up later in settings**. You will be able to create a backup file later on in the Settings tab.
-![KB_-_Desktop_-_Create_new_secret_-_Storage_location](uploads/62f31a0ad4d43e4ce218b93e0e8b70e0/KB_-_Desktop_-_Create_new_secret_-_Storage_location.png)
-6. Set a password to secure your wallet.
-![KB_-_Desktop_-_Create_new_secret_-_Password](uploads/1c978f38000d1cb54436d8c86195b8cb/KB_-_Desktop_-_Create_new_secret_-_Password.png)
+2. Record your 24-words recovery phrase. <br> 
+![KB_-_Desktop_-_Recovery_phrase_censored.svg](uploads/a1cc7f21b646a0fc7c459bba9849905d/KB_-_Desktop_-_Recovery_phrase_censored.svg)
+3. Verify that you have properly recorded your recovery phrase by entering the words corresponding to each sequence number. <br> 
+![KB_-_Desktop_-_Create_new_secret_-_verify.svg](uploads/87c132041db42228f9b147158ab90301/KB_-_Desktop_-_Create_new_secret_-_verify.svg)
+4. Specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F) or leave as it is and click **Continue**. <br> 
+![KB_-_Desktop_-_Create_new_secret_-_Derivation_path.svg](uploads/c39d8596298c384cf3dd22ca20683554/KB_-_Desktop_-_Create_new_secret_-_Derivation_path.svg)
+5. Optional. Select a storage location for a backup file. You can either click **Browse for folder** or enter the folder’s pathname. Click **Continue**. You may also skip this step by clicking **Set up later in settings**. You will be able to create a backup file later on in the Settings tab. <br> 
+![KB_-_Desktop_-_Create_new_secret_-_Storage_location.svg](uploads/0a8582dfe91d297c97f36a811bd5514f/KB_-_Desktop_-_Create_new_secret_-_Storage_location.svg)
+6. Set a password to secure your wallet.<br> 
+![KB_-_Desktop_-_Create_new_secret_-_Password.svg](uploads/50f355670de4ddf347f2607b78a45fd3/KB_-_Desktop_-_Create_new_secret_-_Password.svg)
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
 1. Tap on **Create New Secret**.
-2. Record your 24-words recovery phrase.
-![mobile_-_record_reco_phrase](uploads/6fdc3747fde772388a9bdd5a9d977a73/mobile_-_record_reco_phrase.jpg)
-3. Verify that you have properly recorded your recovery phrase by selecting the word corresponding to each sequence number.
-![mobile_-_reco_phra_check_x4](uploads/029a2eb59d11a1d4a74a3d5ece156b5b/mobile_-_reco_phra_check_x4.jpg)
-4. Set a password to secure your wallet and decide if you want to use biometric authentication with your wallet by switching the toggle on/off.
-![mobile_-_set_password](uploads/6fafb360efef2459094b806253f338a5/mobile_-_set_password.jpg)
+2. Record your 24-words recovery phrase. <br> 
+![mobile_-_record_reco_phrase.svg](uploads/3ecca370a7dc8c5594f5e72f99eaee42/mobile_-_record_reco_phrase.svg)
+3. Verify that you have properly recorded your recovery phrase by selecting the word corresponding to each sequence number. <br> 
+![mobile_-_reco_phra_check_x4.svg](uploads/9aa6915d4d6e354f7efc205e6fed25bb/mobile_-_reco_phra_check_x4.svg)
+4. Set a password to secure your wallet and decide if you want to use biometric authentication with your wallet by switching the toggle on/off. <br> 
+![mobile_-_set_password.svg](uploads/27a8700ab027d2a41323a66ad5c04b2a/mobile_-_set_password.svg)
 
 <br>
 
-## Import a Secret with a Recovery Phrase 🖥️
+## :desktop: Import a Secret with a Recovery Phrase
 Umami support various recovery phrase lengths: 12, 15, 18, 21 or 24 words. This enables users to import secrets from other Tezos wallets.
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 1. Click **Import Secret with Recovery Phrase**.
-2. In the entry form, select the correct recovery phrase format.
-![KB_-_Desktop_-_Import_secret_-_Recovery_phrase_format](uploads/0283ba6486685f25568135af1342f612/KB_-_Desktop_-_Import_secret_-_Recovery_phrase_format.png)
+2. In the entry form, select the correct recovery phrase format. <br> 
+![KB_-_Desktop_-_Recovery_phrase_format.svg](uploads/668ca615b50370b05fa1ad6e3d42e885/KB_-_Desktop_-_Recovery_phrase_format.svg)
 3. Enter the words that compose the recovery phrase.
 4. Optional. Click **Customize Derivation Path** if you want to specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F).
 5. Set a password that will protect your wallet.
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
 1. Tap on **Import Secret with Recovery Phrase**.
-2. Enter the words that compose the recovery phrase and tap on **Continue**.
-![mobile_-_import_secret_-_reco_phrase](uploads/77c38c60202411312a0c0765cab037ca/mobile_-_import_secret_-_reco_phrase.jpg)
+2. Enter the words that compose the recovery phrase and tap on **Continue**. <br> 
+![mobile_-_import_secret_-_reco_phrase.svg](uploads/df3406df3eb4eac0453113e66d8a5c0a/mobile_-_import_secret_-_reco_phrase.svg)
 3. Set a password to secure your wallet and decide if you want to use biometric authentication with your wallet by switching the toggle on/off.
 
 <br>
 
-## Restore from Backup File 🖥️
+## :desktop: Restore from Backup File
 
 This option is available only during your first installation of Umami or if you have offboarded Umami previously. Umami also supports backup files from Galleon.
 1. Click **Restore from Backup**.
 2. Select your backup file. You can either click **Upload File** or enter the file’s pathname.
-3. Enter the password used to encrypt the file.
+3. Enter the password used to encrypt the file. <br> 
 ![KB_-_Desktop_-_Restore_from_backup_1](uploads/e513fe3be4faef564e2bbe7fb34ceb8a/KB_-_Desktop_-_Restore_from_backup_1.png)
 4. Click **Access wallet**. 
 <br/> Umami wallet opens with your keys displayed.
 
 <br>
 
-## Connect a Ledger Device 🖥️
+## :desktop: Connect a Ledger Device
 
 > **Before you Start**
 > - [ ] Plug the Ledger into the computer using a USB cable.
@@ -116,14 +116,14 @@ This option is available only during your first installation of Umami or if you 
 1. In Umami desktop, click **Connect Ledger**.
 2. Click the **Export Public Key** button.
 3. On the Ledger device, confirm the public key export.
-5. In Umami desktop, a popup displaying the list of accounts opens.
+5. In Umami desktop, a popup displaying the list of accounts opens. <br> 
 ![KB_-_Desktop_-_Ledger_-_Accounts_list](uploads/72b6a60e99ab992525e9d2eb31779d73/KB_-_Desktop_-_Ledger_-_Accounts_list.png)
 6. Optional. Click **Advanced Options** if you want to [select a derivation scheme](#set-a-derivation-scheme-%EF%B8%8F) or specify a [custom derivation path](#set-a-custom-derivation-path-%EF%B8%8F). Then click **Verify Accounts** and check the accounts you are about to import.
 7. Click **Import**.
 
 <br>
 
-## Sign up or Sign in with your Google account 🖥️
+## :desktop: Sign up or Sign in with your Google account
 
 This method will load a seedless account. As such, there is no recovery phrase associated to this account.
 
@@ -135,36 +135,36 @@ This method will load a seedless account. As such, there is no recovery phrase a
 
 ## Show Recovery Phrase
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 1. In the side navigation bar, click the **Accounts** tab.
 2. At the top right corner of the screen, click **Management View**.
-3. Next to a secret, on the right, click the **More** button. In the menu, click **Show**.
+3. Next to a secret, on the right, click the **More** button. In the menu, click **Show**. <br> 
 ![KB_-_Desktop_-_Reveal_1_3](uploads/2bbd954a815a2bc68e8c9641924ba21c/KB_-_Desktop_-_Reveal_1_3.png)
 4. Enter your password to reveal your recovery phrase. <br/>
 Your recovery phrase is displayed in a popup window.
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
-1. Tap the **Settings** icon at the top right corner of the screen.
-![mobile_-_settings_icon](uploads/5953beef327f2ab83ea3ff5964383598/mobile_-_settings_icon.jpg)
-2. Select **Show recovery phrase**.
-![mobile_-_settings_list_reco_phra](uploads/295639a3f49db352b51b4459ab008e2d/mobile_-_settings_list_reco_phra.jpg)
+1. Tap the **Settings** icon at the top right corner of the screen. <br> 
+![mobile_-_settings_icon.svg](uploads/6a0f4b205f420a90b06f358c4daa1fde/mobile_-_settings_icon.svg)
+2. Select **Show recovery phrase**. <br> 
+![mobile_-_settings_list_reco_phra.svg](uploads/d8de22a0c18f86847c0cfda12a4d2d32/mobile_-_settings_list_reco_phra.svg)
 3. Authenticate to reveal the recovery phrase.
 
 <br>
 
-## Import a Secret into Umami Mobile 🖥️ 
+## :desktop: Import a Secret into Umami Mobile 
 
 This option is available only during your first installation of Umami mobile or if you have offboarded Umami mobile previously.
 
 1. In Umami desktop, in the side navigation bar, click the **Accounts** tab.
 2. At the top right corner of the screen, click **Management View**.
-3. Next to a secret, on the right, click the **Export** button.
+3. Next to a secret, on the right, click the **Export** button. <br> 
 ![KB_-_Desktop_-_Export_to_mobile_1](uploads/93cd7d1430f365f0932e748958a4e954/KB_-_Desktop_-_Export_to_mobile_1.png)
-<br/> A popup displaying a QR code opens.
+<br/> A popup displaying a QR code opens. <br> 
 ![KB_-_Desktop_-_Export_to_mobile_2](uploads/955d783a2994d1391afe16ffb40a740e/KB_-_Desktop_-_Export_to_mobile_2.png)
 4. Open Umami wallet on your mobile and tap **Import Secret** with Umami desktop.
 5. Tap **Scan QR** and scan the QR code displayed in Umami desktop. 
@@ -172,13 +172,13 @@ This option is available only during your first installation of Umami mobile or 
 
 <br>
 
-## Create a Backup File 🖥️
+## :desktop: Create a Backup File
 
 With a backup file generated in Umami, you will only be able to restore your accounts on another installation of Umami. Galleon backup files are also supported. Please note that the backup file can only contain secrets that have a recovery phrase.
 
 1. In the side navigation bar, at the bottom, click the **Settings** icon button.
 2. In the Settings tab, find the **Wallet Backup** section near the bottom of the page.
-3. Switch the **toggle** on and select the file’s path. You can either click **Browse for folder** or enter the folder’s pathname. Click **Save**.
+3. Switch the **toggle** on and select the file’s path. You can either click **Browse for folder** or enter the folder’s pathname. Click **Save**. <br> 
 ![KB_-_Desktop_-_Backup_file_1](uploads/0b0d183776161f5cb878be3c454a3a65/KB_-_Desktop_-_Backup_file_1.png)
 ![KB_-_Desktop_-_Backup_file_2](uploads/4f25a469cae8dadc3c562fc5100123bc/KB_-_Desktop_-_Backup_file_2.png)
 ![KB_-_Desktop_-_Backup_file_3](uploads/dbfe4900191a3469c70392d2b17b7a72/KB_-_Desktop_-_Backup_file_3.png)
@@ -190,39 +190,39 @@ Please note that the backup file is a password-protected. If you want to restore
 
 ## Derive an Account from a Secret
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 1. In the side navigation bar, click the **Accounts** tab.
 2. At the top right corner of the screen, click **Management View**.
-3. Next to a secret, on the right, click the **Add Account** button.
+3. Next to a secret, on the right, click the **Add Account** button. <br> 
 ![KB_-_Desktop_-_Add_account](uploads/a2a3486273cd34c466a8f379a1323ac3/KB_-_Desktop_-_Add_account.png)
 4. Enter a name for the account and click **Add**.
 5. Enter your password and click **Confirm**.
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
-1. Tap on the **Swap** icon button at the top right corner of the screen.
-![mobile_-_add_account_-_swap_icon](uploads/a0dff561562eba86c4bdae46d46317db/mobile_-_add_account_-_swap_icon.jpg)
-2. Tap on the **Add** icon button at the top right corner of the screen.
-![mobile_-_add_account_-_add_icon](uploads/136395fab30bc049e523ecf35a96a368/mobile_-_add_account_-_add_icon.jpg)
+1. Tap on the **Swap** icon button at the top right corner of the screen. <br> 
+![mobile_-_add_account_-_swap_icon.svg](uploads/23eea7ded3c57ac086d843dccb59ec91/mobile_-_add_account_-_swap_icon.svg)
+2. Tap on the **Add** icon button at the top right corner of the screen. <br> 
+![mobile_-_add_account_-_add_icon.svg](uploads/aefef88970b2259cfc64b02762327027/mobile_-_add_account_-_add_icon.svg)
 3. Choose a name for the account you are about to create.
 4. Authenticate to reveal the recovery phrase.
 
 <br>
 
-## Remove a Secret or an Account 🖥️
+## :desktop: Remove a Secret or an Account
 
 1. In the side navigation bar, click the **Accounts** tab.
 2. At the top right corner of the screen, click **Management View**.
-3. Next to a secret or a Google account, on the right, click the More button. In the menu, click **Delete**.
+3. Next to a secret or a Google account, on the right, click the More button. In the menu, click **Delete**. <br> 
 ![KB_-_Desktop_-_Delete](uploads/08c101512354cb2772241ddd1ab4326b/KB_-_Desktop_-_Delete.png)
 4. Confirm and click **Delete**.
 
 <br>
 
-## Scan a Secret 🖥️
+## :desktop: Scan a Secret
 
 If an account is not displayed in your wallet, you can run a scan of the secret. This will retrieve all the derived accounts active on the blockchain.
 
@@ -230,16 +230,16 @@ If an account is not displayed in your wallet, you can run a scan of the secret.
 2. At the top right corner of the screen, click **Management View**.
 3. Next to a secret, on the right, click the **More** button. In the menu, click **Scan**.
 4. Enter your password and click **Confirm**.
-5. A list of active derived accounts is displayed, click **Import** to add them to your wallet.
+5. A list of active derived accounts is displayed, click **Import** to add them to your wallet. <br> 
 ![KB_-_Desktop_-_Scan_-_List](uploads/ab1480c5e12150bfb030dd0542f203b2/KB_-_Desktop_-_Scan_-_List.png)
 
 <br>
 
-## Edit a Secret 🖥️
+## :desktop: Edit a Secret
 
 1. In the side navigation bar, click the **Accounts** tab.
 2. At the top right corner of the screen, click **Management View**.
-3. Next to a secret, on the right, click the **More** button. In the menu, click **Edit**.
+3. Next to a secret, on the right, click the **More** button. In the menu, click **Edit**. <br> 
 ![KB_-_Desktop_-_Edit_secret](uploads/33a297ac0c3f94cd054c7622d6a57c93/KB_-_Desktop_-_Edit_secret.png)
 4. Enter the new name of the secret.
 5. Click **Update**.
@@ -248,28 +248,28 @@ If an account is not displayed in your wallet, you can run a scan of the secret.
 
 ## Edit an Account 
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 1. In the side navigation bar, click the **Accounts** tab.
 2. At the top right corner of the screen, click **Management View**.
-3. Next to an account, on the right, click the **Pencil** button.
+3. Next to an account, on the right, click the **Pencil** button. <br> 
 ![KB_-_Desktop_-_Edit_account](uploads/10d71a3ca276367f0e54b933fa41555f/KB_-_Desktop_-_Edit_account.png)
 4. Enter the new name of the account.
 5. Click **Update**.
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
-1. Next to an account, on the right, tap on the **Swap** icon button.
-![mobile_-_add_account_-_swap_icon](uploads/e632db3db4b9435e71b50bf857273d1e/mobile_-_add_account_-_swap_icon.jpg)
-2. Next to an account, on the right, tap on the **Pencil** icon button.
-![mobile_-_edit_account_-_edit_icon](uploads/e3449dc69e539c9bd733b02e9a88f712/mobile_-_edit_account_-_edit_icon.jpg)
+1. Next to an account, on the right, tap on the **Swap** icon button. <br> 
+![mobile_-_add_account_-_swap_icon.svg](uploads/119381ed608b136ac52124b386c74cbb/mobile_-_add_account_-_swap_icon.svg)
+2. Next to an account, on the right, tap on the **Pencil** icon button. <br> 
+![mobile_-_edit_account_-_edit_icon.svg](uploads/d76ba3666a8d53ab5c1e66800e8e99b6/mobile_-_edit_account_-_edit_icon.svg)
 3. Enter the new name of the account and tap **Save**.
 
 <br>
 
-## Set a Custom Derivation Path 🖥️
+## :desktop: Set a Custom Derivation Path
 
 This is an advanced feature available during the creation and the importation of a secret. This feature allows users to access different account addresses and create new addresses. 
  
@@ -302,7 +302,7 @@ The derivation path is made up of 5 levels and indexes, each with a special mean
 
 <br>
 
-## Set a Derivation Scheme 🖥️
+## :desktop: Set a Derivation Scheme
 
 This is an advanced feature available only if you connect a Ledger device to Umami wallet. The derivation scheme (or elliptic curve) doesn’t need to be changed. This feature concerns the creation of new addresses. 
 
@@ -318,7 +318,7 @@ Umami supports 3 derivation schemes. Depending on the one you choose, the new im
 
 ***Steps***
 
-1. As you are connecting a Ledger device to Umami, click **Advanced Options** to select a derivation scheme or specify a custom derivation path.
+1. As you are connecting a Ledger device to Umami, click **Advanced Options** to select a derivation scheme or specify a custom derivation path. <br> 
 ![KB_-_Desktop_-_Ledger_-_Advanced_options](uploads/d1ffcc3a9cd25ea19b13a4f275e55daa/KB_-_Desktop_-_Ledger_-_Advanced_options.png)
 ![KB_-_Desktop_-_Ledger_-_Advanced_options__menu_open_](uploads/8560d8ca032896cae0d8a942d9e64dc1/KB_-_Desktop_-_Ledger_-_Advanced_options__menu_open_.png)
 2. Click **Verify Accounts** and check the accounts you are about to import.
@@ -334,17 +334,17 @@ Your accounts are still available to be imported in the future.
 
 ⚠️ In order to regain access to your accounts, please make sure that you keep the recovery phrase.
 
-### Desktop 🖥️
+### :desktop: Desktop
 
 1. In the side navigation bar, at the bottom, click the **Settings** icon button.
 2. In the Settings tab, find the **Danger Zone** section at the bottom of the page.
 3. Click on **Offboard**.
-4. Acknowledge that you have read and understood the disclaimer. Click **Confirm**.
+4. Acknowledge that you have read and understood the disclaimer. Click **Confirm**. <br> 
 ![KB_-_Desktop_-_Offboard_wallet](uploads/60d4d19ed3e051e6d60d71e85088ef5a/KB_-_Desktop_-_Offboard_wallet.png)
 
 ----
 
-### Mobile 📱
+### :iphone: Mobile
 
 1. Tap the **Settings** icon at the top right corner of the screen. 
 2. Select **Offboard Wallet**.
