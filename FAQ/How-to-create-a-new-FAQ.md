@@ -75,3 +75,11 @@ To resize it, you can use either one or the other syntax :
   * Edit it to add a new link to the newly created page.
 
 
+
+# References
+
+You might want to read the following pages for more details on how to write a wiki page :
+
+- https://docs.gitlab.com/ee/user/markdown.html General gitlab markdown documentation
+- https://docs.gitlab.com/ee/user/markdown.html#wiki-specific-markdown Gitlab markdown specific to the wiki pages
+- https://docs.gitlab.com/ee/user/project/wiki/ Documentation about gitlab wikis
