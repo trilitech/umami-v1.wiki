@@ -80,6 +80,6 @@ To resize it, you can use either one or the other syntax :
 
 You might want to read the following pages for more details on how to write a wiki page :
 
-- https://docs.gitlab.com/ee/user/markdown.html General gitlab markdown documentation
-- https://docs.gitlab.com/ee/user/markdown.html#wiki-specific-markdown Gitlab markdown specific to the wiki pages
-- https://docs.gitlab.com/ee/user/project/wiki/ Documentation about gitlab wikis
+- [General gitlab markdown documentation](https://docs.gitlab.com/ee/user/markdown.html)
+- [Gitlab markdown specific to the wiki pages](https://docs.gitlab.com/ee/user/markdown.html#wiki-specific-markdown)
+- [Documentation about gitlab wikis](https://docs.gitlab.com/ee/user/project/wiki/)
