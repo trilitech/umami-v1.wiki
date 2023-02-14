@@ -1,3 +1,4 @@
+# How to connect Umami to DApps
 [[_TOC_]]
 
 ## :desktop: Desktop
