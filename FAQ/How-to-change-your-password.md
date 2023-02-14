@@ -1,8 +1,8 @@
-Follow these steps to change your password.  
+# Follow these steps to change your password.  
 
 [[_TOC_]]  
 
-# :desktop: Change your password on your desktop
+## :desktop: Change your password on your desktop
 
 If you have forgotten your password or would like to change it, there’s no way for you to reset your password.
 
@@ -22,7 +22,7 @@ Please note that offboarding will permanently delete any data from your device, 
 
 <br />
 
-# :iphone: Change your password on your mobile device
+## :iphone: Change your password on your mobile device
 
 1. Open your Umami mobile app.
 2. Tap the Settings icon button at the top right corner.
@@ -37,4 +37,4 @@ Please note that offboarding will permanently delete any data from your device, 
 
 Need further assistance? [Ask for help.](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/FAQ/Ask-for-help) 
 
-<br>
+<br />
