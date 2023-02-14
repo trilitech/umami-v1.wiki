@@ -1,3 +1,4 @@
+# How to update Umami
 [[_TOC_]]
 
 ## :desktop: Desktop
@@ -43,4 +44,4 @@ If you want to learn more on the subject of keys/accounts or other Umami related
 
 Need further assistance? [Ask for help.](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/FAQ/Ask-for-help) 
 
-<br>
+<br />
