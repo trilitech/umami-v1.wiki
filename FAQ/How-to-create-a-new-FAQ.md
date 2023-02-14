@@ -1,3 +1,4 @@
+# How to create a new FAQ
 [[_TOC_]]
 
 ## Problem
@@ -32,18 +33,26 @@ Contact the Umami team through one of the existing channels : [FAQ/Ask-for-help]
 Use the following template to structure your wiki FAQ pages :
 
 ```markdown
+# <title of the knowledge-base page>
 [[_TOC_]] 
 ## Problem
-<!-- describe the problem observed, maybe including error or logs extracts to confirm the FAQ case this is about.-->
-## Cause
-<!-- if the cause to this issue is know, you can add such paragraph. For example : external dependency failure, outdated version, ... -->
+<!-- Describe the problem observed, maybe including error or logs extracts to confirm the FAQ case this is about.-->
 
-## Workaround
-<!-- if workardound(s) are known, it can is helpful to document them for users to try -->
+## Cause
+<!-- If the cause to this issue is know, you can add such paragraph. For example : external dependency failure, outdated version, ... -->
+
+## Resolutions
+### Workaround
+ <!-- remove if not relevant-->
+<!-- if workardound(s) are known, it can is helpful to document it  for users to try -->
 <!-- ### workaround 1 : ... -->
 
-## Solution
+### Solution
 <!-- If a solution is known, step by step how to resolve the problem -->
+
+<!-- Always leave the following section in all pages-->
+## Ask for help
+[FAQ/Ask-for-help](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/FAQ/Ask-for-help)
 ```
 
 #### **Step 4.2** : How to use the template 
@@ -76,7 +85,7 @@ To resize it, you can use either one or the other syntax :
 
 
 
-# References
+## References
 
 You might want to read the following pages for more details on how to write a wiki page :
 
