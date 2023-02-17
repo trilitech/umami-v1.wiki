@@ -42,10 +42,10 @@ Umami mobile is not (yet) built by F-Droid currently, but you still can install 
 
    ![image](uploads/5f9114a9fe81d2fba970706d7aa9fe73/image.png){width=27%}
 
-2. Open F-Droid, go to Settings/Repositories and add a repository. 
-Both Repository address and Fingerprint fields should be automatically filled from your clipboard.<br />
-The fingerprint (SHA-256) of the repository signing key is:
-`82 EC 37 25 EC 7D 8F 54 F7 40 E5 DA 9E 8C F6 6B BE 4E CA CC 2F A6 B7 B4 1A E5 B6 FE 29 F7 54 EF`
+2. Open F-Droid, go to **Settings/Repositories** and **add a repository**.<br> 
+   Both Repository address and Fingerprint fields should be automatically filled from your clipboard. If this is not the case, fill out the entries manually: 
+   * URL: `https://fdroid.umamiwallet.com/repo`
+   * Fingerprint (SHA-256) of the repository signing key: `82 EC 37 25 EC 7D 8F 54 F7 40 E5 DA 9E 8C F6 6B BE 4E CA CC 2F A6 B7 B4 1A E5 B6 FE 29 F7 54 EF`<br />
 
 <br />
 
