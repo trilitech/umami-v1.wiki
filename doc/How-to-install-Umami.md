@@ -2,7 +2,7 @@
 
 
 
-# :desktop: Desktop
+## :desktop: Desktop
 
 1. Visit [umamiwallet.com](https://umamiwallet.com/)
 2. Click **Download** in the top menu bar.
@@ -17,9 +17,10 @@
 
 <br />
 
-# :iphone: Mobile  
+## :iphone: Mobile  
 
-## iOS and Android
+### iOS and Android
+
 1. Visit [umamiwallet.com](https://umamiwallet.com/)
 2. Click on **Download**.
 3. A QR code will appear, tap **click HERE** below and you will be routed to your official app store. <br />
@@ -27,7 +28,13 @@
 4. From here, complete the usual app store download confirmation process.
 
 
-## F-droid
+### F-droid
+
+F-Droid is an android marketplace for open-source projects.
+
+Umami mobile is not (yet) built by F-Droid currently, but you still can install Umami Mobile on android through the F-Droid application by adding our specific repository, where our latest Android builds are pushed
+
+
 1. Either scan the QR code on [this page](https://fdroid.umamiwallet.com/repo/?fingerprint=82EC3725EC7D8F54F740E5DA9E8CF66BBE4ECACC2FA6B7B41AE5B6FE29F754EF) or copy [this link](https://fdroid.umamiwallet.com/repo/?fingerprint=82EC3725EC7D8F54F740E5DA9E8CF66BBE4ECACC2FA6B7B41AE5B6FE29F754EF). 
 2. Open F-Droid, go to Settings/Repositories and add a repository. 
 Both Repository address and Fingerprint fields should be automatically filled from your clipboard.<br />
