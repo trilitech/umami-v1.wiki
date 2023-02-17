@@ -1,5 +1,3 @@
-# Follow these steps to change your password.  
-
 [[_TOC_]]  
 
 ## :desktop: Change your password on your desktop
