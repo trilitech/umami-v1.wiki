@@ -10,6 +10,7 @@ Table of Contents
 - [Batch File Format Specifications :desktop:](doc/Batch File Format Specifications)
 - [Manage Contacts with the Address Book :desktop: :iphone:](doc/Manage Contacts with the Address Book)
 - [Managing Networks :desktop: :iphone:](doc/Managing Networks)
+- [Manage Multisigs Accounts :desktop:](doc/Manage Multisig Accounts)
 
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
