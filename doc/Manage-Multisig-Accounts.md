@@ -57,7 +57,7 @@ The multisig contract currently used in Umami allows the following actions:
 1. Select a multisig contract as Sender account.
 1. Select the recipient.
 1. Click **Prepare Transaction**.
-1. (Optional) Select which of your implicit account owning the multisig contract will sign the operation proposal and click **Continue**. If you want to use a multisig and an implicit account, please refer to the [Nesting multisigs](#) section for more details.
+1. (Optional) Select which of your implicit account owning the multisig contract will sign the operation proposal and click **Continue**. If you want to use a multisig and an implicit account, please refer to the [Nesting multisigs](#nesting-multisigs) section for more details.
 1. Review the details of the operation, enter your password and click **Confirm**. <br>
 1. Go to the Operations tab and select the Multisig subtab to follow the operation’s status updates.  <br>
 
