@@ -49,7 +49,7 @@ Generic pages :
 
 <hr/>
 
-# [Processes information]
+## Processes information
 This folder contains policies that are to be adhered to by members of Team Umami, in order to ensure quality of the Umami system and to limits its risk exposure.
 
 [process/](process)
