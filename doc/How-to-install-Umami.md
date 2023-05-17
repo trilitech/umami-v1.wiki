@@ -51,7 +51,7 @@ Umami mobile is not (yet) built by F-Droid currently, but you still can install 
 
 <br />
 
-Need further assistance? [Ask for help](wiki/Ask-for-help) 
+Need further assistance? [Ask for help](wiki/Ask-for-help).
 
 <br>
 
