@@ -5,8 +5,8 @@ able of Contents
 - [User Documentation](#user-documentation)
 - [FAQ - Support Knowledge Base](#faq-support-knowledge-base)
 - [Contribution guidelines](#contribution-guidelines)
-- - [Code guidelines](#code-guidelines)
-- - [Deployment process](#deployment-process)
+  - [Code guidelines](#code-guidelines)
+  - [Deployment process](#deployment-process)
 - [Implementation documentation](#implementation-documentation)
 
 
