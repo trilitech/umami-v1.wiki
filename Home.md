@@ -1,6 +1,4 @@
-T
-***
-able of Contents
+Table of Contents
 
 - [User Documentation](#user-documentation)
 - [FAQ - Support Knowledge Base](#faq-support-knowledge-base)
@@ -8,9 +6,7 @@ able of Contents
   - [Code guidelines](#code-guidelines)
   - [Deployment process](#deployment-process)
 - [Implementation documentation](#implementation-documentation)
-
-
-[Processes information](https://github.com/trilitech/umami-v1/wiki/home/_edit#processes-information)
+- [Processes information](#processes-information)
 
 <hr/>
 
