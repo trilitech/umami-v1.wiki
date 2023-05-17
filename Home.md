@@ -24,8 +24,8 @@ Frequently asked questions and recurring support request answers.
 - [faq/](wiki/faq) : list of all FAQ pages
 
 Generic pages :
-- [FAQ/Ask-for-help](wiki/faq/Ask-for-help)
-- [FAQ/How-to-create-a-new-FAQ](wiki/faq/How-to-create-a-new-FAQ)
+- [FAQ/Ask-for-help](wiki/faq/ask-for-help)
+- [FAQ/How-to-create-a-new-FAQ](wiki/faq/how-to-create-a-new-fAQ)
 
 <hr/> 
 
