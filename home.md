@@ -1,7 +1,7 @@
 Table of Contents
 
-[User Documentation](#user-documentation)
-[FAQ - Support Knowledge Base](https://github.com/trilitech/umami-v1/wiki/home/_edit#faq-support-knowledge-base)
+- [User Documentation](#user-documentation)
+- [FAQ - Support Knowledge Base](#faq-support-knowledge-base)
 
 [Contribution guidelines](https://github.com/trilitech/umami-v1/wiki/home/_edit#contribution-guidelines)
 [Code guidelines](https://github.com/trilitech/umami-v1/wiki/home/_edit#code-guidelines)
