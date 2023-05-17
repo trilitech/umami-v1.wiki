@@ -1,8 +1,4 @@
-[[_TOC_]]  
-
-
-
-## :desktop: Desktop
+## Desktop
 
 1. Visit [umamiwallet.com](https://umamiwallet.com/)
 2. Click **Download** in the top menu bar.
@@ -20,7 +16,7 @@
 
 <br />
 
-## :iphone: Mobile  
+## Mobile  
 
 ### iOS and Android
 
@@ -55,7 +51,7 @@ Umami mobile is not (yet) built by F-Droid currently, but you still can install 
 
 <br />
 
-Need further assistance? [Ask for help.](https://gitlab.com/nomadic-labs/umami-wallet/umami/-/wikis/FAQ/Ask-for-help) 
+Need further assistance? [Ask for help](wiki/ask-for-help) 
 
 <br>
 
