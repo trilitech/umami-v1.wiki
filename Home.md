@@ -1,10 +1,12 @@
-Table of Contents
+T
+***
+able of Contents
 
 - [User Documentation](#user-documentation)
 - [FAQ - Support Knowledge Base](#faq-support-knowledge-base)
 - [Contribution guidelines](#contribution-guidelines)
--- [Code guidelines](#code-guidelines)
--- [Deployment process](#deployment-process)
+- - [Code guidelines](#code-guidelines)
+- - [Deployment process](#deployment-process)
 - [Implementation documentation](#implementation-documentation)
 
 
@@ -59,3 +61,5 @@ This folder contains policies that are to be adhered to by members of Team Umami
 - [Incident Management Policy](process/incident management)
 - [Change Management (CAB)](process/change-management-cab)
 - [Terminology](process/terminology)
+
+***
