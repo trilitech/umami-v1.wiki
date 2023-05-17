@@ -31,21 +31,21 @@ Generic pages :
 
 # Contribution guidelines
 - [How to contribute through MRs](wiki/contribution-through-merge-request)
-- [Code review](contrib/code-review)
+- [Code review](wiki/code-review)
 
 ## Code guidelines
-- [Standard library](contrib/Standard library)
-- [I18n](contrib/Internationalization)
-- [Error management](contrib/Error management)
-- [Icons](contrib/Icons)
+- [Standard library](wiki/standard-library)
+- [I18n](wik/internationalization)
+- [Error management](wiki/error-management)
+- [Icons](wiki/icons)
 
 ## Deployment process
-- [Writing a testrun](contrib/Test runs)
-- [Package registry](contrib/Umami packages registry)
-- [Releasing](contrib/Releasing Umami)
+- [Writing a testrun](wiki/test-runs)
+- [Package registry](wiki/umami-packages-registry)
+- [Releasing](wiki/releasing-umami)
 
 ## Implementation documentation
-- [Auto-update](implem/Auto-update)
+- [Auto-update](wiki/auto-update)
 
 <hr/>
 
