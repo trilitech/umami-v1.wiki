@@ -12,7 +12,7 @@ Table of Contents
 
 # User Documentation
 - [How to Install Umami](#/wiki/doc/How to Install Umami)
-- [Manage Accounts](wiki/doc/)
+- [Manage Accounts](wiki/manage-accounts)
 - [Batch File Format Specifications (Desktop only)](doc/Batch File Format Specifications)
 - [Manage Contacts with the Address Book](doc/Manage Contacts with the Address Book)
 - [Managing Networks](doc/Managing Networks)
