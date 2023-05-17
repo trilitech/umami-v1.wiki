@@ -35,7 +35,7 @@ Generic pages :
 
 ## Code guidelines
 - [Standard library](wiki/standard-library)
-- [I18n](wik/internationalization)
+- [I18n](wiki/internationalization)
 - [Error management](wiki/error-management)
 - [Icons](wiki/icons)
 
@@ -53,9 +53,9 @@ Generic pages :
 This folder contains policies that are to be adhered to by members of Team Umami, in order to ensure quality of the Umami system and to limits its risk exposure.
 
 [process/](process)
-- [Operations Handbook](process/operations handbook)
-- [Incident Management Policy](process/incident management)
-- [Change Management (CAB)](process/change-management-cab)
-- [Terminology](process/terminology)
+- [Operations Handbook](wiki/operations-handbook)
+- [Incident Management Policy](wiki/incident-management)
+- [Change Management (CAB)](wiki/change-management-cab)
+- [Terminology](wiki/terminology)
 
 ***
