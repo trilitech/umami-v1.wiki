@@ -11,7 +11,7 @@ Table of Contents
 <hr/>
 
 # User Documentation
-- [How to Install Umami](#doc/How to Install Umami)
+- [How to Install Umami](/doc/How to Install Umami)
 - [Manage Accounts](doc/Manage Accounts)
 - [Batch File Format Specifications (Desktop only)](doc/Batch File Format Specifications)
 - [Manage Contacts with the Address Book](doc/Manage Contacts with the Address Book)
