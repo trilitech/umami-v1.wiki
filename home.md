@@ -5,7 +5,7 @@ Table of Contents
 <hr/>
 
 # User Documentation
-- [How to Install Umami :desktop: :iphone:](doc/How to Install Umami)
+- [How to Install Umami :desktop: :iphone:](#doc/How to Install Umami)
 - [Manage Accounts :desktop: :iphone:](doc/Manage Accounts)
 - [Batch File Format Specifications :desktop:](doc/Batch File Format Specifications)
 - [Manage Contacts with the Address Book :desktop: :iphone:](doc/Manage Contacts with the Address Book)
