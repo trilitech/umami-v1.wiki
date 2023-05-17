@@ -2,11 +2,10 @@ Table of Contents
 
 - [User Documentation](#user-documentation)
 - [FAQ - Support Knowledge Base](#faq-support-knowledge-base)
-
-[Contribution guidelines](https://github.com/trilitech/umami-v1/wiki/home/_edit#contribution-guidelines)
-[Code guidelines](https://github.com/trilitech/umami-v1/wiki/home/_edit#code-guidelines)
-[Deployment process](https://github.com/trilitech/umami-v1/wiki/home/_edit#deployment-process)
-[Implementation documentation](https://github.com/trilitech/umami-v1/wiki/home/_edit#implementation-documentation)
+- [Contribution guidelines](#contribution-guidelines)
+-- [Code guidelines](#code-guidelines)
+-- [Deployment process](#deployment-process)
+- [Implementation documentation](#implementation-documentation)
 
 
 [Processes information](https://github.com/trilitech/umami-v1/wiki/home/_edit#processes-information)
