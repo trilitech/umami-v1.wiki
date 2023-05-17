@@ -25,13 +25,13 @@ Frequently asked questions and recurring support request answers.
 
 Generic pages :
 - [Ask for help](wiki/ask-for-help)
-- [How to create a new FAQ](wiki/faq/how-to-create-a-new-fAQ)
+- [How to create a new FAQ](wiki/how-to-create-a-new-fAQ)
 
 <hr/> 
 
 # Contribution guidelines
-- [How to contribute through MRs](contrib/Contribution through Merge Request)
-- [Code review](contrib/Code Review)
+- [How to contribute through MRs](wiki/contribution-through-merge-request)
+- [Code review](contrib/code-review)
 
 ## Code guidelines
 - [Standard library](contrib/Standard library)
