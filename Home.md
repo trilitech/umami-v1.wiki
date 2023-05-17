@@ -11,12 +11,12 @@ Table of Contents
 <hr/>
 
 # User Documentation
-- [How to Install Umami](#/wiki/doc/How to Install Umami)
+- [How to Install Umami](wiki/how-to-install-umami)
 - [Manage Accounts](wiki/manage-accounts)
-- [Batch File Format Specifications (Desktop only)](doc/Batch File Format Specifications)
-- [Manage Contacts with the Address Book](doc/Manage Contacts with the Address Book)
-- [Managing Networks](doc/Managing Networks)
-- [Manage Multisig Accounts (Desktop only)](doc/Manage Multisig Accounts)
+- [Batch File Format Specifications (Desktop only)](wiki/batch-file-format-specifications)
+- [Manage Contacts with the Address Book](wiki/manage-contacts-with-the-address-book)
+- [Managing Networks](wiki/managing-networks)
+- [Manage Multisig Accounts (Desktop only)](wiki/manage-multisig-accounts)
 
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
