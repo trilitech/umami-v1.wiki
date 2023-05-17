@@ -11,12 +11,12 @@ Table of Contents
 <hr/>
 
 # User Documentation
-- [How to Install Umami :desktop: :iphone:](#doc/How to Install Umami)
-- [Manage Accounts :desktop: :iphone:](doc/Manage Accounts)
-- [Batch File Format Specifications :desktop:](doc/Batch File Format Specifications)
-- [Manage Contacts with the Address Book :desktop: :iphone:](doc/Manage Contacts with the Address Book)
-- [Managing Networks :desktop: :iphone:](doc/Managing Networks)
-- [Manage Multisig Accounts :desktop:](doc/Manage Multisig Accounts)
+- [How to Install Umami](#doc/How to Install Umami)
+- [Manage Accounts](doc/Manage Accounts)
+- [Batch File Format Specifications (Desktop only)](doc/Batch File Format Specifications)
+- [Manage Contacts with the Address Book](doc/Manage Contacts with the Address Book)
+- [Managing Networks](doc/Managing Networks)
+- [Manage Multisig Accounts (Desktop only)](doc/Manage Multisig Accounts)
 
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
