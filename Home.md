@@ -21,11 +21,11 @@ Table of Contents
 # FAQ - Support Knowledge Base
 Frequently asked questions and recurring support request answers.
 
-- [faq/](faq) : list of all FAQ pages
+- [faq/](wiki/faq) : list of all FAQ pages
 
 Generic pages :
-- [FAQ/Ask-for-help](FAQ/Ask-for-help)
-- [FAQ/How-to-create-a-new-FAQ](FAQ/How-to-create-a-new-FAQ)
+- [FAQ/Ask-for-help](wiki/faq/Ask-for-help)
+- [FAQ/How-to-create-a-new-FAQ](wiki/faq/How-to-create-a-new-FAQ)
 
 <hr/> 
 
